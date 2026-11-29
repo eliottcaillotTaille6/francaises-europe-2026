@@ -95,7 +95,7 @@ export async function findVideos(game, compName, channels, today, taken = new Se
   for (const ch of channels) {
     const q = `${game.home.short} v ${game.away.short}`;
     const html = await fetchText(`https://www.youtube.com/${ch}/search?query=${encodeURIComponent(q)}`, {
-      ttl: 6 * 3600,
+      ttl: 300,
       headers: { 'Accept-Language': 'en-US,en;q=0.8' },
     });
     for (const v of results(html)) {
