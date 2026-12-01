@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:38:26.629Z",
+ "updated": "2026-12-01T21:21:39.223Z",
  "season": "2026-27",
  "games": [
   {
@@ -17160,6 +17160,91 @@
     "channel": "@FIBA",
     "duration_s": 7960,
     "kind": "full"
+   }
+  },
+  {
+   "id": "ECW-135361",
+   "final": true,
+   "competition": "ECW",
+   "round": "Regular Season",
+   "group": "K",
+   "date": "2026-12-01",
+   "tipoff_utc": "2026-12-01T17:30:00Z",
+   "venue": "Arena Botevgrad, Botevgrad",
+   "home": {
+    "name": "BC Montana 2003",
+    "short": "BC Montana 2003",
+    "code": "MONT",
+    "score": 74
+   },
+   "away": {
+    "name": "SBS Ostrava",
+    "short": "SBS Ostrava",
+    "code": "OVA",
+    "score": 60
+   },
+   "links": {
+    "game": "https://www.fiba.basketball/en/events/eurocup-women-26-27/games/135361-MONT-OVA",
+    "boxscore": "https://www.fiba.basketball/en/events/eurocup-women-26-27/games/135361-MONT-OVA#boxscore",
+    "pbp": "https://www.fiba.basketball/en/events/eurocup-women-26-27/games/135361-MONT-OVA#playByPlay"
+   },
+   "lines": {
+    "india-farcy": {
+     "player_id": "india-farcy",
+     "team": "BC Montana 2003",
+     "side": "home",
+     "jersey": "4",
+     "status": "played",
+     "starter": true,
+     "stats": {
+      "pts": 6,
+      "fgm": 3,
+      "fga": 12,
+      "tpm": 0,
+      "tpa": 4,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 2,
+      "dreb": 2,
+      "reb": 4,
+      "ast": 0,
+      "stl": 1,
+      "blk": 0,
+      "to": 4,
+      "pf": 1,
+      "min": 19.4,
+      "sec": 1162
+     },
+     "source": "fiba"
+    },
+    "marina-ewodo": {
+     "player_id": "marina-ewodo",
+     "team": "SBS Ostrava",
+     "side": "away",
+     "jersey": "14",
+     "status": "played",
+     "starter": true,
+     "stats": {
+      "pts": 9,
+      "fgm": 4,
+      "fga": 12,
+      "tpm": 0,
+      "tpa": 3,
+      "ftm": 1,
+      "fta": 2,
+      "oreb": 2,
+      "dreb": 6,
+      "reb": 8,
+      "ast": 1,
+      "stl": 2,
+      "blk": 1,
+      "to": 0,
+      "pf": 3,
+      "min": 23.7,
+      "sec": 1420
+     },
+     "source": "fiba"
+    }
    }
   }
  ]
