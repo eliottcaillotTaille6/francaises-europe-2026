@@ -60,6 +60,8 @@ jobs:
 
       - name: Récupération des matchs et des vidéos
         if: github.event_name != 'push'
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}   # API YouTube officielle (vidéos des matchs)
         run: node scripts/update.mjs
 
       - name: Commit des données

@@ -10,6 +10,11 @@
 // - « Full Basketball Game » d'au moins 45 min (match complet) ou « Highlights » (résumé).
 // Les directs à venir (« LIVE - … », sans durée) sont ignorés.
 import { fetchText } from './http.mjs';
+import * as ytapi from './ytapi.mjs';
+
+// identifiants des chaînes (API YouTube) : config/competitions.json → youtube_channels
+const CHANNEL_IDS = { '@euroleaguewomen': 'UChsN13M_uLLQQ8lFewoXxzA', '@FIBA': 'UCtInrnU3QbWqFGsdKT1GZtg' };
+const isoDaysAgo = (n) => `${new Date(Date.now() - n * 86400000).toISOString().slice(0, 10)}T00:00:00Z`;
 
 const plain = (s) => (s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 // mots trop courants pour distinguer deux clubs
@@ -93,6 +98,17 @@ export function classify(v, game, compName, today) {
 export async function findVideos(game, compName, channels, today, taken = new Set()) {
   const found = { full: null, highlights: null };
   for (const ch of channels) {
+    if (ytapi.hasApi() && CHANNEL_IDS[ch]) {
+      // API : vidéos de la chaîne des 16 derniers jours, lues une fois par mise à jour
+      for (const v of await ytapi.channelVideos(CHANNEL_IDS[ch], isoDaysAgo(16))) {
+        const vv = { ...v, age_days: { min: v.age_days, max: v.age_days } };
+        const kind = classify(vv, game, compName, today);
+        if (!kind || found[kind] || taken.has(`https://www.youtube.com/watch?v=${v.id}`)) continue;
+        found[kind] = { url: `https://www.youtube.com/watch?v=${v.id}`, title: v.title, channel: ch, duration_s: v.duration_s };
+      }
+      if (found.full && found.highlights) break;
+      continue;
+    }
     const q = `${game.home.short} v ${game.away.short}`;
     const html = await fetchText(`https://www.youtube.com/${ch}/search?query=${encodeURIComponent(q)}`, {
       ttl: 300,
