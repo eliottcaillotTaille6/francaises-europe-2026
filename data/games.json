@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:46:47.010Z",
+ "updated": "2026-12-02T18:22:40.479Z",
  "season": "2026-27",
  "games": [
   {
@@ -17253,6 +17253,115 @@
     "channel": "@FIBA",
     "duration_s": 6935,
     "kind": "full"
+   }
+  },
+  {
+   "id": "ELW-135184",
+   "final": true,
+   "competition": "ELW",
+   "round": "Regular Season - First Round",
+   "group": "D",
+   "date": "2026-12-02",
+   "tipoff_utc": "2026-12-02T16:00:00Z",
+   "venue": "Basaksehir Genclik ve Spor Tesisleri, Istanbul",
+   "home": {
+    "name": "Emlak Konut Spor Kulübü",
+    "short": "Emlak Konut",
+    "code": "EKSK",
+    "score": 70
+   },
+   "away": {
+    "name": "ZVVZ USK Praha",
+    "short": "ZVVZ USK Praha",
+    "code": "USK",
+    "score": 83
+   },
+   "links": {
+    "game": "https://www.fiba.basketball/en/events/euroleague-women-26-27/games/135184-EKSK-USK",
+    "boxscore": "https://www.fiba.basketball/en/events/euroleague-women-26-27/games/135184-EKSK-USK#boxscore",
+    "pbp": "https://www.fiba.basketball/en/events/euroleague-women-26-27/games/135184-EKSK-USK#playByPlay"
+   },
+   "lines": {
+    "pauline-astier": {
+     "player_id": "pauline-astier",
+     "team": "ZVVZ USK Praha",
+     "side": "away",
+     "jersey": "18",
+     "status": "played",
+     "starter": true,
+     "stats": {
+      "pts": 19,
+      "fgm": 6,
+      "fga": 8,
+      "tpm": 0,
+      "tpa": 1,
+      "ftm": 7,
+      "fta": 8,
+      "oreb": 2,
+      "dreb": 8,
+      "reb": 10,
+      "ast": 11,
+      "stl": 2,
+      "blk": 1,
+      "to": 4,
+      "pf": 2,
+      "min": 30.8,
+      "sec": 1850
+     },
+     "source": "fiba"
+    },
+    "migna-toure": {
+     "player_id": "migna-toure",
+     "team": "ZVVZ USK Praha",
+     "side": "away",
+     "jersey": "28",
+     "status": "played",
+     "starter": true,
+     "stats": {
+      "pts": 8,
+      "fgm": 3,
+      "fga": 12,
+      "tpm": 2,
+      "tpa": 8,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 2,
+      "dreb": 2,
+      "reb": 4,
+      "ast": 2,
+      "stl": 0,
+      "blk": 0,
+      "to": 1,
+      "pf": 1,
+      "min": 27,
+      "sec": 1619
+     },
+     "source": "fiba"
+    },
+    "aminata-gueye": {
+     "player_id": "aminata-gueye",
+     "team": "ZVVZ USK Praha",
+     "side": "away",
+     "jersey": "",
+     "status": "absent",
+     "starter": false,
+     "stats": null,
+     "source": "fiba"
+    }
+   },
+   "videos_checked": "2026-12-02",
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=AGud550sf6k",
+    "title": "Regular Season | Emlak Konut v ZVVZ USK Praha | Full Basketball Game | EuroLeague Women 2026-27",
+    "channel": "@euroleaguewomen",
+    "duration_s": 6816,
+    "kind": "full"
+   },
+   "highlights": {
+    "url": "https://www.youtube.com/watch?v=45dWovc7uLM",
+    "title": "Emlak Konut v ZVVZ USK Praha | Full Game Highlights | EuroLeague Women 2026-27",
+    "channel": "@euroleaguewomen",
+    "duration_s": 660
    }
   }
  ]
