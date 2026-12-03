@@ -2631,5 +2631,28 @@
   "fiba_pages": {
    "ECW": "https://www.fiba.basketball/en/events/eurocup-women-26-27/teams/landerneau-bretagne-basket/291042-rebecca-tsobgny"
   }
+ },
+ {
+  "id": "louann-lilou-richeter",
+  "fiba_person_id": 433853,
+  "name": "Louann, Lilou Richeter",
+  "dob": "2008-03-17",
+  "competitions": [
+   "ECW"
+  ],
+  "clubs": [
+   "Charnay Basket"
+  ],
+  "games_on_sheet": 0,
+  "position": "",
+  "height_cm": null,
+  "number": "23",
+  "club": "Charnay Basket",
+  "club_country": "FRA",
+  "active": true,
+  "note": "ajoutée automatiquement",
+  "fiba_pages": {
+   "ECW": "https://www.fiba.basketball/en/events/eurocup-women-26-27/teams/charnay-basket/433853-louann-lilou-richeter"
+  }
  }
 ]
