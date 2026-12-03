@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:24:31.358Z",
+ "updated": "2026-12-03T19:30:40.027Z",
  "season": "2026-27",
  "games": [
   {
@@ -17454,6 +17454,13 @@
     "title": "Kibirkstis-TOKS v Casademont Zaragoza | Full Game Highlights | EuroLeague Women 2026-27",
     "channel": "@euroleaguewomen",
     "duration_s": 659
+   },
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=lJQ-45sWURU",
+    "title": "Kibirkstis-TOKS v Casademont Zaragoza | Full Basketball Game | EuroLeague Women 2026-27",
+    "channel": "@euroleaguewomen",
+    "duration_s": 7938,
+    "kind": "full"
    }
   },
   {
@@ -17720,6 +17727,13 @@
     "title": "CS Rapid Bucuresti v Valencia Basket Club | Full Game Highlights | EuroLeague Women 2026-27",
     "channel": "@euroleaguewomen",
     "duration_s": 660
+   },
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=9jgBvXUmYwQ",
+    "title": "CS Rapid Bucuresti v Valencia Basket Club | Full Basketball Game | EuroLeague Women 2026-27",
+    "channel": "@euroleaguewomen",
+    "duration_s": 6996,
+    "kind": "full"
    }
   },
   {
@@ -18931,6 +18945,13 @@
     "title": "Tango Bourges Basket v Lotto AZS UMCS Lublin | Full Game Highlights | EuroLeague Women 2026-27",
     "channel": "@euroleaguewomen",
     "duration_s": 659
+   },
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=z3V-wq40n2c",
+    "title": "Tango Bourges Basket v Lotto AZS UMCS Lublin | Full Basketball Game | EuroLeague Women 2026-27",
+    "channel": "@euroleaguewomen",
+    "duration_s": 7618,
+    "kind": "full"
    }
   },
   {
@@ -19409,6 +19430,178 @@
     "duration_s": 6770,
     "kind": "full"
    }
+  },
+  {
+   "id": "ECW-135296",
+   "final": true,
+   "competition": "ECW",
+   "round": "Regular Season",
+   "group": "D",
+   "date": "2026-12-03",
+   "tipoff_utc": "2026-12-03T17:00:00Z",
+   "venue": "Servet Tazegul Spor Salonu, Mersin",
+   "home": {
+    "name": "CIMSA CBK Mersin",
+    "short": "CIMSA CBK Mersin",
+    "code": "CBK",
+    "score": 73
+   },
+   "away": {
+    "name": "Olympiacos S.F.P.",
+    "short": "Olympiacos SFP",
+    "code": "OSFP",
+    "score": 62
+   },
+   "links": {
+    "game": "https://www.fiba.basketball/en/events/eurocup-women-26-27/games/135296-CBK-OSFP",
+    "boxscore": "https://www.fiba.basketball/en/events/eurocup-women-26-27/games/135296-CBK-OSFP#boxscore",
+    "pbp": "https://www.fiba.basketball/en/events/eurocup-women-26-27/games/135296-CBK-OSFP#playByPlay"
+   },
+   "lines": {
+    "carla-leite": {
+     "player_id": "carla-leite",
+     "team": "CIMSA CBK Mersin",
+     "side": "home",
+     "jersey": "0",
+     "status": "played",
+     "starter": true,
+     "stats": {
+      "pts": 11,
+      "fgm": 4,
+      "fga": 12,
+      "tpm": 1,
+      "tpa": 5,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 1,
+      "reb": 1,
+      "ast": 3,
+      "stl": 0,
+      "blk": 0,
+      "to": 2,
+      "pf": 1,
+      "min": 25.9,
+      "sec": 1555
+     },
+     "source": "fiba"
+    },
+    "kariata-diaby": {
+     "player_id": "kariata-diaby",
+     "team": "CIMSA CBK Mersin",
+     "side": "home",
+     "jersey": "29",
+     "status": "played",
+     "starter": true,
+     "stats": {
+      "pts": 16,
+      "fgm": 7,
+      "fga": 8,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 4,
+      "dreb": 4,
+      "reb": 8,
+      "ast": 2,
+      "stl": 1,
+      "blk": 0,
+      "to": 3,
+      "pf": 4,
+      "min": 27,
+      "sec": 1617
+     },
+     "source": "fiba"
+    },
+    "yohana-ewodo": {
+     "player_id": "yohana-ewodo",
+     "team": "Olympiacos SFP",
+     "side": "away",
+     "jersey": "8",
+     "status": "played",
+     "starter": true,
+     "stats": {
+      "pts": 6,
+      "fgm": 3,
+      "fga": 8,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 0,
+      "fta": 1,
+      "oreb": 3,
+      "dreb": 1,
+      "reb": 4,
+      "ast": 4,
+      "stl": 0,
+      "blk": 0,
+      "to": 1,
+      "pf": 3,
+      "min": 28.8,
+      "sec": 1728
+     },
+     "source": "fiba"
+    }
+   },
+   "videos_checked": "2026-12-03"
+  },
+  {
+   "id": "ECW-135343",
+   "final": true,
+   "competition": "ECW",
+   "round": "Regular Season",
+   "group": "H",
+   "date": "2026-12-03",
+   "tipoff_utc": "2026-12-03T17:30:00Z",
+   "venue": "Centrum Sportu Politechniki Poznanskiej, Poznan",
+   "home": {
+    "name": "ENEA AZS Politechnika Poznan",
+    "short": "ENEA AZS Politechnika Poznan",
+    "code": "ENEA",
+    "score": 97
+   },
+   "away": {
+    "name": "BCF Elfic Fribourg",
+    "short": "BCF Elfic Fribourg",
+    "code": "ELFIC",
+    "score": 46
+   },
+   "links": {
+    "game": "https://www.fiba.basketball/en/events/eurocup-women-26-27/games/135343-ENEA-ELFIC",
+    "boxscore": "https://www.fiba.basketball/en/events/eurocup-women-26-27/games/135343-ENEA-ELFIC#boxscore",
+    "pbp": "https://www.fiba.basketball/en/events/eurocup-women-26-27/games/135343-ENEA-ELFIC#playByPlay"
+   },
+   "lines": {
+    "mila-benjak": {
+     "player_id": "mila-benjak",
+     "team": "BCF Elfic Fribourg",
+     "side": "away",
+     "jersey": "14",
+     "status": "played",
+     "starter": false,
+     "stats": {
+      "pts": 0,
+      "fgm": 0,
+      "fga": 1,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 0,
+      "reb": 0,
+      "ast": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 1,
+      "pf": 2,
+      "min": 5.4,
+      "sec": 322
+     },
+     "source": "fiba"
+    }
+   },
+   "videos_checked": "2026-12-03"
   }
  ]
 }
