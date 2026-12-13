@@ -18,7 +18,12 @@ const dateShortFR = (ymd) => noon(ymd).toLocaleDateString('fr-FR', { day: 'numer
 const timeParis = (utc) =>
   new Date(utc).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).replace(':', ' h ');
 const kickoff = (g) => (g.tipoff_utc ? `${timeParis(g.tipoff_utc)} (Paris)` : '');
-const age = (dob) => (dob ? Math.floor((Date.now() - Date.parse(dob)) / (365.25 * 86400000)) : null);
+const age = (dob) => {   // âge exact (anniversaire compris), date de Paris
+  if (!dob) return null;
+  const [y, m, d] = dob.split('-').map(Number);
+  const [ty, tm, td] = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Paris' }).split('-').map(Number);
+  return ty - y - (tm < m || (tm === m && td < d) ? 1 : 0);
+};
 
 // Postes FIBA en français
 const POSTES = {
