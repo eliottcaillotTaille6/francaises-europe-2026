@@ -69,7 +69,7 @@ jobs:
         run: |
           git config user.name "francaises-europe-bot"
           git config user.email "francaises-europe-bot@users.noreply.github.com"
-          git add data/games.json data/players.json data/missing-games.md
+          git add data/games.json data/players.json data/missing-games.md data/records.json
           git diff --cached --quiet || git commit -m "Données du $(TZ=Europe/Paris date +%F)"
           git push
 

@@ -1,0 +1,1477 @@
+{
+ "players": {
+  "sarah-ousfar": {
+   "fiba": "425969-sarah-ousfar",
+   "events": [],
+   "ELW": null,
+   "ECW": null
+  },
+  "oceanie-monpierre": {
+   "fiba": "224099-oceanie-monpierre",
+   "events": [
+    "eurocup-women-24-25 (2)",
+    "eurocup-women-208763 (8)",
+    "eurocup-women-208498 (6)",
+    "eurocup-women-208435 (8)",
+    "eurocup-women-208293 (3)",
+    "eurocup-women-208139 (8)",
+    "euroleague-women-10849 (13)",
+    "euroleague-women-10101 (1)"
+   ],
+   "ELW": {
+    "opp": "Castors Braine",
+    "pts": 2,
+    "event": "euroleague-women-10849"
+   },
+   "ECW": {
+    "opp": "Bodrum Basketbol",
+    "pts": 14,
+    "event": "eurocup-women-24-25"
+   }
+  },
+  "ana-tadic": {
+   "fiba": "196698-ana-tadic",
+   "events": [
+    "eurocup-women-25-26 (10)",
+    "euroleague-women-24-25 (6)",
+    "eurocup-women-24-25 (4)",
+    "euroleague-women-208762 (19)",
+    "eurocup-women-208435 (9)"
+   ],
+   "ELW": {
+    "opp": "Beretta Famila Schio",
+    "pts": 15,
+    "event": "euroleague-women-208762"
+   },
+   "ECW": {
+    "opp": "KP Brno",
+    "pts": 23,
+    "event": "eurocup-women-208435"
+   }
+  },
+  "camille-droguet": {
+   "fiba": "224097-camille-droguet",
+   "events": [
+    "euroleague-women-25-26 (15)",
+    "eurocup-women-24-25 (7)"
+   ],
+   "ELW": {
+    "opp": "DVTK HUNTHERM",
+    "pts": 14,
+    "event": "euroleague-women-25-26"
+   },
+   "ECW": {
+    "opp": "Iraklis STIHL",
+    "pts": 15,
+    "event": "eurocup-women-24-25"
+   }
+  },
+  "emma-peytour": {
+   "fiba": "253743-emma-peytour",
+   "events": [],
+   "ELW": null,
+   "ECW": null
+  },
+  "mariama-daramy": {
+   "fiba": "254405-mariama-daramy",
+   "events": [
+    "eurocup-women-25-26 (8)",
+    "eurocup-women-24-25 (8)"
+   ],
+   "ELW": null,
+   "ECW": {
+    "opp": "Piestanske Cajky",
+    "pts": 18,
+    "event": "eurocup-women-24-25"
+   }
+  },
+  "marie-pardon": {
+   "fiba": "237519-marie-pardon",
+   "events": [
+    "euroleague-women-25-26 (14)",
+    "euroleague-women-24-25 (14)",
+    "euroleague-women-208762 (14)",
+    "eurocup-women-208435 (10)",
+    "eurocup-women-208048 (8)"
+   ],
+   "ELW": {
+    "opp": "Perfumerias Avenida",
+    "pts": 11,
+    "event": "euroleague-women-208762"
+   },
+   "ECW": {
+    "opp": "House of Talents Spurs",
+    "pts": 12,
+    "event": "eurocup-women-208435"
+   }
+  },
+  "sixtine-macquet": {
+   "fiba": "226186-sixtine-macquet",
+   "events": [
+    "euroleague-women-25-26 (16)",
+    "euroleague-women-24-25 (16)",
+    "euroleague-women-208762 (14)"
+   ],
+   "ELW": {
+    "opp": "Besiktas JK",
+    "pts": 15,
+    "event": "euroleague-women-24-25"
+   },
+   "ECW": null
+  },
+  "sophia-elenga": {
+   "fiba": "183443-sophia-elenga",
+   "events": [
+    "euroleague-women-7538 (1)"
+   ],
+   "ELW": {
+    "opp": "Uni Györ",
+    "pts": 0,
+    "event": "euroleague-women-7538"
+   },
+   "ECW": null
+  },
+  "maeva-febrissy": {
+   "fiba": "324562-maeva-febrissy",
+   "events": [
+    "eurocup-women-208763 (8)",
+    "eurocup-women-208498 (6)"
+   ],
+   "ELW": null,
+   "ECW": {
+    "opp": "Rutronik Stars Keltern",
+    "pts": 0,
+    "event": "eurocup-women-208763"
+   }
+  },
+  "india-farcy": {
+   "fiba": "254411-india-farcy",
+   "events": [
+    "eurocup-women-25-26 (2)",
+    "euroleague-women-208138 (4)",
+    "eurocup-women-208048 (1)"
+   ],
+   "ELW": {
+    "opp": "Arka Gdynia",
+    "pts": 0,
+    "event": "euroleague-women-208138"
+   },
+   "ECW": {
+    "opp": "UFAB49",
+    "pts": 8,
+    "event": "eurocup-women-25-26"
+   }
+  },
+  "mila-benjak": {
+   "fiba": "365363-mila-benjak",
+   "events": [
+    "eurocup-women-25-26 (5)"
+   ],
+   "ELW": null,
+   "ECW": {
+    "opp": "Villeneuve d'Ascq LM",
+    "pts": 0,
+    "event": "eurocup-women-25-26"
+   }
+  },
+  "angelina-turmel": {
+   "fiba": "196702-angelina-turmel",
+   "events": [
+    "eurocup-women-24-25 (10)",
+    "eurocup-women-9415 (9)"
+   ],
+   "ELW": null,
+   "ECW": {
+    "opp": "Castors Braine",
+    "pts": 10,
+    "event": "eurocup-women-24-25"
+   }
+  },
+  "marieme-badiane": {
+   "fiba": "183622-marieme-badiane",
+   "events": [
+    "euroleague-women-25-26 (12)",
+    "euroleague-women-24-25 (14)",
+    "euroleague-women-208762 (4)",
+    "eurocup-women-208763 (5)",
+    "eurocup-women-208498 (11)",
+    "eurocup-women-208435 (13)",
+    "euroleague-women-208138 (15)",
+    "eurocup-women-208048 (14)"
+   ],
+   "ELW": {
+    "opp": "Fenerbahce Oznur Kablo ",
+    "pts": 17,
+    "event": "euroleague-women-208138"
+   },
+   "ECW": {
+    "opp": "BDS Dinamo Sassari",
+    "pts": 23,
+    "event": "eurocup-women-208763"
+   }
+  },
+  "axelle-raggiri": {
+   "fiba": "369134-axelle-raggiri",
+   "events": [],
+   "ELW": null,
+   "ECW": null
+  },
+  "garance-rabot": {
+   "fiba": "289983-garance-rabot",
+   "events": [
+    "eurocup-women-25-26 (14)",
+    "eurocup-women-24-25 (7)",
+    "eurocup-women-208763 (7)",
+    "eurocup-women-208498 (11)",
+    "eurocup-women-208435 (2)",
+    "euroleague-women-208292 (2)"
+   ],
+   "ELW": {
+    "opp": "Sopron Basket",
+    "pts": 0,
+    "event": "euroleague-women-208292"
+   },
+   "ECW": {
+    "opp": "Neptunas-Amberton",
+    "pts": 24,
+    "event": "eurocup-women-24-25"
+   }
+  },
+  "lina-sardi-lakedja": {
+   "fiba": "418904-lina-sardi-lakedja",
+   "events": [],
+   "ELW": null,
+   "ECW": null
+  },
+  "maelys-dupont": {
+   "fiba": "403425-maelys-dupont",
+   "events": [
+    "eurocup-women-25-26 (9)"
+   ],
+   "ELW": null,
+   "ECW": {
+    "opp": "ZKK Ragusa",
+    "pts": 3,
+    "event": "eurocup-women-25-26"
+   }
+  },
+  "maryama-m-baye": {
+   "fiba": "369127-maryama-m-baye",
+   "events": [],
+   "ELW": null,
+   "ECW": null
+  },
+  "mathilde-domenger": {
+   "fiba": "226145-mathilde-domenger",
+   "events": [
+    "eurocup-women-24-25 (6)",
+    "euroleague-women-208292 (2)",
+    "eurocup-women-208139 (7)"
+   ],
+   "ELW": {
+    "opp": "Sopron Basket",
+    "pts": 4,
+    "event": "euroleague-women-208292"
+   },
+   "ECW": {
+    "opp": "BCF Elfic Fribourg",
+    "pts": 12,
+    "event": "eurocup-women-24-25"
+   }
+  },
+  "oumou-diarisso": {
+   "fiba": "256113-oumou-diarisso",
+   "events": [
+    "eurocup-women-25-26 (8)",
+    "eurocup-women-24-25 (12)",
+    "eurocup-women-208435 (10)"
+   ],
+   "ELW": null,
+   "ECW": {
+    "opp": "CS Rapid Bucuresti",
+    "pts": 19,
+    "event": "eurocup-women-25-26"
+   }
+  },
+  "romane-bernies": {
+   "fiba": "175635-romane-bernies",
+   "events": [
+    "eurocup-women-25-26 (11)",
+    "eurocup-women-24-25 (12)",
+    "eurocup-women-208763 (10)",
+    "eurocup-women-208498 (12)",
+    "euroleague-women-208434 (0)",
+    "euroleague-women-208138 (16)",
+    "eurocup-women-208048 (14)",
+    "euroleague-women-10849 (15)",
+    "eurocup-women-9415 (8)",
+    "euroleague-women-8107 (17)",
+    "euroleague-women-7538 (16)",
+    "euroleague-women-7038 (20)",
+    "euroleague-women-6654 (6)"
+   ],
+   "ELW": {
+    "opp": "LDLC ASVEL Feminin ",
+    "pts": 18,
+    "event": "euroleague-women-208138"
+   },
+   "ECW": {
+    "opp": "ZKK Plamen Pozega",
+    "pts": 23,
+    "event": "eurocup-women-208498"
+   }
+  },
+  "sara-chevaugeon": {
+   "fiba": "175640-sara-chevaugeon",
+   "events": [
+    "eurocup-women-25-26 (8)",
+    "eurocup-women-208763 (1)",
+    "eurocup-women-208498 (10)",
+    "eurocup-women-208435 (13)",
+    "euroleague-women-208292 (8)",
+    "eurocup-women-208139 (9)",
+    "euroleague-women-208047 (14)",
+    "eurocup-women-208048 (2)",
+    "eurocup-women-10856 (10)",
+    "euroleague-women-10101 (14)",
+    "euroleague-women-9416 (14)",
+    "eurocup-women-9415 (5)"
+   ],
+   "ELW": {
+    "opp": "Perfumerias Avenida",
+    "pts": 15,
+    "event": "euroleague-women-208047"
+   },
+   "ECW": {
+    "opp": "KSSSE ENEA AZS AJP Gorzów",
+    "pts": 24,
+    "event": "eurocup-women-25-26"
+   }
+  },
+  "sarah-cisse": {
+   "fiba": "322588-sarah-cisse",
+   "events": [
+    "eurocup-women-25-26 (13)"
+   ],
+   "ELW": null,
+   "ECW": {
+    "opp": "ZKK Ragusa",
+    "pts": 28,
+    "event": "eurocup-women-25-26"
+   }
+  },
+  "ana-maria-filip": {
+   "fiba": "147994-ana-maria-filip",
+   "events": [
+    "euroleague-women-24-25 (14)",
+    "euroleague-women-208434 (12)",
+    "euroleague-women-208138 (3)",
+    "eurocup-women-208139 (10)",
+    "euroleague-women-208047 (14)",
+    "eurocup-women-208048 (2)",
+    "eurocup-women-10856 (9)",
+    "euroleague-women-10101 (14)",
+    "euroleague-women-9416 (9)",
+    "eurocup-women-9415 (6)",
+    "eurocup-women-8111 (7)",
+    "eurocup-women-7054 (10)",
+    "euroleague-women-6654 (12)",
+    "euroleague-women-6150 (10)",
+    "euroleague-women-5668 (10)",
+    "euroleague-women-5238 (5)",
+    "euroleague-women-4800 (4)"
+   ],
+   "ELW": {
+    "opp": "CCC Polkowice",
+    "pts": 23,
+    "event": "euroleague-women-6654"
+   },
+   "ECW": {
+    "opp": "Botas SK",
+    "pts": 22,
+    "event": "eurocup-women-208139"
+   }
+  },
+  "assitan-kone": {
+   "fiba": "183641-assitan-kone",
+   "events": [
+    "eurocup-women-208763 (10)",
+    "eurocup-women-208498 (5)",
+    "eurocup-women-208435 (8)",
+    "eurocup-women-208293 (5)",
+    "euroleague-women-10849 (16)"
+   ],
+   "ELW": {
+    "opp": "Nadezhda",
+    "pts": 9,
+    "event": "euroleague-women-10849"
+   },
+   "ECW": {
+    "opp": "Virtus Segafredo Bologna",
+    "pts": 21,
+    "event": "eurocup-women-208435"
+   }
+  },
+  "blanche-mavambou": {
+   "fiba": "227343-blanche-mavambou",
+   "events": [
+    "euroleague-women-208047 (9)"
+   ],
+   "ELW": {
+    "opp": "ZVVZ USK Praha",
+    "pts": 3,
+    "event": "euroleague-women-208047"
+   },
+   "ECW": null
+  },
+  "celine-hortense-gomis": {
+   "fiba": "415676-celine-hortense-gomis",
+   "events": [],
+   "ELW": null,
+   "ECW": null
+  },
+  "clarisse-legrand": {
+   "fiba": "196692-clarisse-legrand",
+   "events": [],
+   "ELW": null,
+   "ECW": null
+  },
+  "coralie-chabrier": {
+   "fiba": "226143-coralie-chabrier",
+   "events": [
+    "eurocup-women-25-26 (8)",
+    "eurocup-women-24-25 (8)",
+    "euroleague-women-208138 (14)",
+    "eurocup-women-208048 (9)"
+   ],
+   "ELW": {
+    "opp": "Sopron Basket",
+    "pts": 3,
+    "event": "euroleague-women-208138"
+   },
+   "ECW": {
+    "opp": "Sopron Basket",
+    "pts": 12,
+    "event": "eurocup-women-24-25"
+   }
+  },
+  "elise-marie": {
+   "fiba": "185586-elise-marie",
+   "events": [],
+   "ELW": null,
+   "ECW": null
+  },
+  "joana-konate": {
+   "fiba": "392977-joana-konate",
+   "events": [],
+   "ELW": null,
+   "ECW": null
+  },
+  "yvanna-enjolvy": {
+   "fiba": "237513-yvanna-enjolvy",
+   "events": [],
+   "ELW": null,
+   "ECW": null
+  },
+  "ornella-bankole": {
+   "fiba": "196660-ornella-bankole",
+   "events": [
+    "euroleague-women-25-26 (19)",
+    "euroleague-women-208499 (12)",
+    "eurocup-women-208435 (8)",
+    "eurocup-women-208293 (3)",
+    "euroleague-women-208138 (12)",
+    "eurocup-women-208048 (16)",
+    "euroleague-women-10849 (7)"
+   ],
+   "ELW": {
+    "opp": "Basket Landes",
+    "pts": 16,
+    "event": "euroleague-women-25-26"
+   },
+   "ECW": {
+    "opp": "Lointek Gernika",
+    "pts": 29,
+    "event": "eurocup-women-208435"
+   }
+  },
+  "binta-drame": {
+   "fiba": "237510-binta-drame",
+   "events": [
+    "eurocup-women-25-26 (8)",
+    "eurocup-women-208435 (10)"
+   ],
+   "ELW": null,
+   "ECW": {
+    "opp": "Athinaikos Qualco",
+    "pts": 15,
+    "event": "eurocup-women-25-26"
+   }
+  },
+  "camille-sevaux": {
+   "fiba": "369139-camille-sevaux",
+   "events": [],
+   "ELW": null,
+   "ECW": null
+  },
+  "claire-dalstra": {
+   "fiba": "345043-claire-dalstra",
+   "events": [
+    "eurocup-women-25-26 (8)",
+    "eurocup-women-24-25 (6)"
+   ],
+   "ELW": null,
+   "ECW": {
+    "opp": "Athinaikos Qualco",
+    "pts": 6,
+    "event": "eurocup-women-25-26"
+   }
+  },
+  "lola-dely": {
+   "fiba": "368244-lola-dely",
+   "events": [
+    "eurocup-women-25-26 (1)"
+   ],
+   "ELW": null,
+   "ECW": {
+    "opp": "KSSSE ENEA AZS AJP Gorzów",
+    "pts": 0,
+    "event": "eurocup-women-25-26"
+   }
+  },
+  "louise-bussiere": {
+   "fiba": "254404-louise-bussiere",
+   "events": [
+    "euroleague-women-25-26 (16)",
+    "euroleague-women-24-25 (16)",
+    "euroleague-women-208762 (14)"
+   ],
+   "ELW": {
+    "opp": "Serco UNI Gyor",
+    "pts": 13,
+    "event": "euroleague-women-208762"
+   },
+   "ECW": null
+  },
+  "margaux-raimbault": {
+   "fiba": "369136-margaux-raimbault",
+   "events": [
+    "euroleague-women-25-26 (2)"
+   ],
+   "ELW": {
+    "opp": "Spar Girona",
+    "pts": 0,
+    "event": "euroleague-women-25-26"
+   },
+   "ECW": null
+  },
+  "maye-toure": {
+   "fiba": "254441-maye-toure",
+   "events": [
+    "eurocup-women-25-26 (8)",
+    "euroleague-women-208138 (7)"
+   ],
+   "ELW": {
+    "opp": "Gelecek Koleji Cukurova",
+    "pts": 2,
+    "event": "euroleague-women-208138"
+   },
+   "ECW": {
+    "opp": "KSSSE ENEA AZS AJP Gorzów",
+    "pts": 14,
+    "event": "eurocup-women-25-26"
+   }
+  },
+  "carla-leite": {
+   "fiba": "297990-carla-leite",
+   "events": [
+    "euroleague-women-25-26 (17)",
+    "euroleague-women-24-25 (3)",
+    "eurocup-women-24-25 (10)"
+   ],
+   "ELW": {
+    "opp": "Valencia Basket Club",
+    "pts": 23,
+    "event": "euroleague-women-25-26"
+   },
+   "ECW": {
+    "opp": "Movistar Estudiantes",
+    "pts": 28,
+    "event": "eurocup-women-24-25"
+   }
+  },
+  "kariata-diaby": {
+   "fiba": "205973-kariata-diaby",
+   "events": [
+    "euroleague-women-25-26 (13)",
+    "euroleague-women-24-25 (15)",
+    "euroleague-women-208762 (19)",
+    "euroleague-women-208499 (2)",
+    "eurocup-women-208498 (14)",
+    "eurocup-women-208435 (10)",
+    "eurocup-women-208293 (4)"
+   ],
+   "ELW": {
+    "opp": "Perfumerias Avenida",
+    "pts": 26,
+    "event": "euroleague-women-208762"
+   },
+   "ECW": {
+    "opp": "KP Brno",
+    "pts": 18,
+    "event": "eurocup-women-208435"
+   }
+  },
+  "diana-balayera": {
+   "fiba": "210143-diana-balayera",
+   "events": [],
+   "ELW": null,
+   "ECW": null
+  },
+  "leila-lacan": {
+   "fiba": "271135-leila-lacan",
+   "events": [
+    "euroleague-women-25-26 (16)",
+    "euroleague-women-24-25 (16)",
+    "eurocup-women-208763 (6)",
+    "eurocup-women-208498 (10)"
+   ],
+   "ELW": {
+    "opp": "Fenerbahce Opet",
+    "pts": 28,
+    "event": "euroleague-women-25-26"
+   },
+   "ECW": {
+    "opp": "KP Brno",
+    "pts": 22,
+    "event": "eurocup-women-208498"
+   }
+  },
+  "nell-angloma": {
+   "fiba": "298543-nell-angloma",
+   "events": [
+    "eurocup-women-25-26 (14)",
+    "eurocup-women-24-25 (12)"
+   ],
+   "ELW": null,
+   "ECW": {
+    "opp": "LOTTO AZS UMCS Lublin",
+    "pts": 28,
+    "event": "eurocup-women-25-26"
+   }
+  },
+  "tima-pouye": {
+   "fiba": "211043-tima-pouye",
+   "events": [
+    "euroleague-women-25-26 (14)",
+    "euroleague-women-24-25 (11)",
+    "eurocup-women-208763 (8)",
+    "eurocup-women-208498 (5)",
+    "eurocup-women-208435 (12)",
+    "eurocup-women-208293 (7)",
+    "eurocup-women-208048 (10)"
+   ],
+   "ELW": {
+    "opp": "Flammes Carolo Basket",
+    "pts": 20,
+    "event": "euroleague-women-25-26"
+   },
+   "ECW": {
+    "opp": "Antalya BSB Toroslar BC",
+    "pts": 30,
+    "event": "eurocup-women-208763"
+   }
+  },
+  "coline-franchelin": {
+   "fiba": "219441-coline-franchelin",
+   "events": [
+    "euroleague-women-25-26 (12)",
+    "eurocup-women-208763 (2)",
+    "eurocup-women-208498 (6)",
+    "eurocup-women-208435 (8)",
+    "eurocup-women-208048 (9)"
+   ],
+   "ELW": {
+    "opp": "Beretta Famila Schio",
+    "pts": 14,
+    "event": "euroleague-women-25-26"
+   },
+   "ECW": {
+    "opp": "Villeneuve d'Ascq LM",
+    "pts": 12,
+    "event": "eurocup-women-208498"
+   }
+  },
+  "isabelle-strunc": {
+   "fiba": "155986-isabelle-strunc",
+   "events": [
+    "euroleague-women-25-26 (12)",
+    "eurocup-women-24-25 (8)",
+    "eurocup-women-10102 (8)"
+   ],
+   "ELW": {
+    "opp": "Sopron Basket",
+    "pts": 13,
+    "event": "euroleague-women-25-26"
+   },
+   "ECW": {
+    "opp": "Iraklis STIHL",
+    "pts": 17,
+    "event": "eurocup-women-24-25"
+   }
+  },
+  "maia-hirsch": {
+   "fiba": "254412-maia-hirsch",
+   "events": [
+    "euroleague-women-25-26 (10)",
+    "eurocup-women-24-25 (5)",
+    "euroleague-women-208762 (8)",
+    "euroleague-women-208499 (2)",
+    "eurocup-women-208498 (13)"
+   ],
+   "ELW": {
+    "opp": "Sopron Basket",
+    "pts": 14,
+    "event": "euroleague-women-25-26"
+   },
+   "ECW": {
+    "opp": "Roche Vendee Basket Club",
+    "pts": 15,
+    "event": "eurocup-women-208498"
+   }
+  },
+  "noemie-brochant": {
+   "fiba": "219437-noemie-brochant",
+   "events": [
+    "euroleague-women-25-26 (12)",
+    "eurocup-women-208763 (8)"
+   ],
+   "ELW": {
+    "opp": "Galatasaray Cagdas Faktoring",
+    "pts": 16,
+    "event": "euroleague-women-25-26"
+   },
+   "ECW": {
+    "opp": "Zabiny Brno",
+    "pts": 16,
+    "event": "eurocup-women-208763"
+   }
+  },
+  "tenin-magassa": {
+   "fiba": "226187-tenin-magassa",
+   "events": [
+    "euroleague-women-25-26 (5)"
+   ],
+   "ELW": {
+    "opp": "Galatasaray Cagdas Faktoring",
+    "pts": 4,
+    "event": "euroleague-women-25-26"
+   },
+   "ECW": null
+  },
+  "vaciana-gomis": {
+   "fiba": "269677-vaciana-gomis",
+   "events": [
+    "euroleague-women-25-26 (12)",
+    "eurocup-women-208763 (10)"
+   ],
+   "ELW": {
+    "opp": "Tango Bourges Basket",
+    "pts": 15,
+    "event": "euroleague-women-25-26"
+   },
+   "ECW": {
+    "opp": "Flammes Carolo Basket",
+    "pts": 21,
+    "event": "eurocup-women-208763"
+   }
+  },
+  "wallen-rhennam-vainqueur": {
+   "fiba": "369138-wallen-rhennam-vainqueur",
+   "events": [
+    "eurocup-women-25-26 (1)",
+    "eurocup-women-24-25 (1)"
+   ],
+   "ELW": null,
+   "ECW": {
+    "opp": "BLMA",
+    "pts": 0,
+    "event": "eurocup-women-25-26"
+   }
+  },
+  "marine-fauthoux": {
+   "fiba": "226150-marine-fauthoux",
+   "events": [
+    "euroleague-women-24-25 (17)",
+    "euroleague-women-208762 (13)",
+    "euroleague-women-208499 (12)",
+    "euroleague-women-208434 (11)",
+    "eurocup-women-208435 (2)",
+    "euroleague-women-208292 (8)",
+    "eurocup-women-208048 (10)"
+   ],
+   "ELW": {
+    "opp": "Perfumerias Avenida",
+    "pts": 25,
+    "event": "euroleague-women-208499"
+   },
+   "ECW": {
+    "opp": "Tango Bourges",
+    "pts": 20,
+    "event": "eurocup-women-208435"
+   }
+  },
+  "marie-mane": {
+   "fiba": "191621-marie-mane",
+   "events": [
+    "euroleague-women-24-25 (7)",
+    "euroleague-women-10849 (12)",
+    "eurocup-women-9415 (10)",
+    "euroleague-women-7038 (1)"
+   ],
+   "ELW": {
+    "opp": "Tango Bourges Basket",
+    "pts": 15,
+    "event": "euroleague-women-24-25"
+   },
+   "ECW": {
+    "opp": "Namur",
+    "pts": 19,
+    "event": "eurocup-women-9415"
+   }
+  },
+  "zoe-wadoux": {
+   "fiba": "226199-zoe-wadoux",
+   "events": [
+    "eurocup-women-25-26 (10)",
+    "eurocup-women-24-25 (2)",
+    "eurocup-women-208763 (6)",
+    "eurocup-women-208498 (10)",
+    "eurocup-women-208293 (5)"
+   ],
+   "ELW": null,
+   "ECW": {
+    "opp": "Slavia Banska Bystrica",
+    "pts": 23,
+    "event": "eurocup-women-208498"
+   }
+  },
+  "caroline-heriaud": {
+   "fiba": "275546-caroline-heriaud",
+   "events": [
+    "euroleague-women-24-25 (1)",
+    "eurocup-women-24-25 (10)",
+    "euroleague-women-208762 (19)",
+    "euroleague-women-208499 (2)",
+    "eurocup-women-208498 (14)",
+    "eurocup-women-208435 (10)",
+    "eurocup-women-208293 (3)",
+    "eurocup-women-208139 (8)"
+   ],
+   "ELW": {
+    "opp": "Virtus Segafredo Bologna",
+    "pts": 15,
+    "event": "euroleague-women-208762"
+   },
+   "ECW": {
+    "opp": "Haukar",
+    "pts": 19,
+    "event": "eurocup-women-208435"
+   }
+  },
+  "emma-cariou": {
+   "fiba": "424713-emma-cariou",
+   "events": [],
+   "ELW": null,
+   "ECW": null
+  },
+  "hawa-komara": {
+   "fiba": "271134-hawa-komara",
+   "events": [],
+   "ELW": null,
+   "ECW": null
+  },
+  "janice-albert": {
+   "fiba": "420987-janice-albert",
+   "events": [],
+   "ELW": null,
+   "ECW": null
+  },
+  "lea-cortana": {
+   "fiba": "424719-lea-cortana",
+   "events": [],
+   "ELW": null,
+   "ECW": null
+  },
+  "manaelle-yerbe": {
+   "fiba": "424727-manaelle-yerbe",
+   "events": [],
+   "ELW": null,
+   "ECW": null
+  },
+  "mathilde-selle": {
+   "fiba": "320375-mathilde-selle",
+   "events": [
+    "euroleague-women-25-26 (13)",
+    "euroleague-women-24-25 (11)",
+    "eurocup-women-208763 (7)"
+   ],
+   "ELW": {
+    "opp": "Galatasaray Cagdas Faktoring",
+    "pts": 2,
+    "event": "euroleague-women-25-26"
+   },
+   "ECW": {
+    "opp": "Antalya BSB Toroslar BC",
+    "pts": 4,
+    "event": "eurocup-women-208763"
+   }
+  },
+  "naelle-boudhil": {
+   "fiba": "424729-naelle-boudhil",
+   "events": [],
+   "ELW": null,
+   "ECW": null
+  },
+  "sara-roumy": {
+   "fiba": "255153-sara-roumy",
+   "events": [
+    "eurocup-women-25-26 (8)",
+    "eurocup-women-208763 (6)",
+    "euroleague-women-208499 (14)",
+    "euroleague-women-208434 (14)",
+    "eurocup-women-208435 (1)"
+   ],
+   "ELW": {
+    "opp": "Spar Girona",
+    "pts": 15,
+    "event": "euroleague-women-208434"
+   },
+   "ECW": {
+    "opp": "GDESSA-Barreiro",
+    "pts": 24,
+    "event": "eurocup-women-208763"
+   }
+  },
+  "yohana-ewodo": {
+   "fiba": "226148-yohana-ewodo",
+   "events": [
+    "euroleague-women-25-26 (15)",
+    "euroleague-women-24-25 (16)",
+    "euroleague-women-208762 (14)",
+    "eurocup-women-208435 (10)"
+   ],
+   "ELW": {
+    "opp": "Tango Bourges Basket",
+    "pts": 18,
+    "event": "euroleague-women-24-25"
+   },
+   "ECW": {
+    "opp": "Villeneuve d'Ascq LM",
+    "pts": 21,
+    "event": "eurocup-women-208435"
+   }
+  },
+  "eleonore-villiot": {
+   "fiba": "419894-eleonore-villiot",
+   "events": [],
+   "ELW": null,
+   "ECW": null
+  },
+  "marah-mougnutou": {
+   "fiba": "276596-marah-mougnutou",
+   "events": [],
+   "ELW": null,
+   "ECW": null
+  },
+  "melyssa-dutruel": {
+   "fiba": "238784-melyssa-dutruel",
+   "events": [],
+   "ELW": null,
+   "ECW": null
+  },
+  "marina-ewodo": {
+   "fiba": "211037-marina-ewodo",
+   "events": [
+    "eurocup-women-25-26 (8)",
+    "eurocup-women-24-25 (6)",
+    "eurocup-women-208293 (5)"
+   ],
+   "ELW": null,
+   "ECW": {
+    "opp": "Iraklis STIHL",
+    "pts": 16,
+    "event": "eurocup-women-24-25"
+   }
+  },
+  "axelle-merceron": {
+   "fiba": "297847-axelle-merceron",
+   "events": [
+    "eurocup-women-24-25 (12)",
+    "eurocup-women-208763 (7)",
+    "eurocup-women-208498 (11)"
+   ],
+   "ELW": null,
+   "ECW": {
+    "opp": "MB Zaglebie Sosnowiec",
+    "pts": 17,
+    "event": "eurocup-women-24-25"
+   }
+  },
+  "alix-duchet": {
+   "fiba": "196688-alix-duchet",
+   "events": [
+    "euroleague-women-25-26 (14)",
+    "euroleague-women-24-25 (12)",
+    "eurocup-women-208763 (10)",
+    "euroleague-women-208499 (13)",
+    "euroleague-women-208434 (2)",
+    "eurocup-women-208435 (11)",
+    "euroleague-women-208292 (2)",
+    "euroleague-women-208138 (11)",
+    "eurocup-women-208048 (16)",
+    "eurocup-women-10102 (6)"
+   ],
+   "ELW": {
+    "opp": "Atomeromu KSC Szekszard",
+    "pts": 20,
+    "event": "euroleague-women-208499"
+   },
+   "ECW": {
+    "opp": "Antalya BSB Toroslar BC",
+    "pts": 20,
+    "event": "eurocup-women-208763"
+   }
+  },
+  "clarince-djaldi-tabdi": {
+   "fiba": "183630-clarince-djaldi-tabdi",
+   "events": [
+    "eurocup-women-25-26 (10)",
+    "euroleague-women-24-25 (16)",
+    "euroleague-women-208762 (14)",
+    "euroleague-women-208499 (3)",
+    "eurocup-women-208435 (10)",
+    "eurocup-women-208293 (5)",
+    "eurocup-women-208048 (12)"
+   ],
+   "ELW": {
+    "opp": "Beretta Famila Schio",
+    "pts": 19,
+    "event": "euroleague-women-24-25"
+   },
+   "ECW": {
+    "opp": "Valencia Basket Club SAD",
+    "pts": 19,
+    "event": "eurocup-women-208293"
+   }
+  },
+  "elodie-naigre": {
+   "fiba": "199243-elodie-naigre",
+   "events": [
+    "euroleague-women-25-26 (14)",
+    "eurocup-women-24-25 (12)",
+    "eurocup-women-208763 (10)",
+    "eurocup-women-208498 (12)",
+    "euroleague-women-208434 (16)",
+    "eurocup-women-208293 (3)"
+   ],
+   "ELW": {
+    "opp": "Spar Girona",
+    "pts": 14,
+    "event": "euroleague-women-25-26"
+   },
+   "ECW": {
+    "opp": "Reyer Venezia",
+    "pts": 14,
+    "event": "eurocup-women-208293"
+   }
+  },
+  "ines-pitarch-granel": {
+   "fiba": "297569-ines-pitarch-granel",
+   "events": [
+    "euroleague-women-25-26 (13)",
+    "euroleague-women-24-25 (9)"
+   ],
+   "ELW": {
+    "opp": "Spar Girona",
+    "pts": 12,
+    "event": "euroleague-women-25-26"
+   },
+   "ECW": null
+  },
+  "maeva-djaldi-tabdi": {
+   "fiba": "209538-maeva-djaldi-tabdi",
+   "events": [
+    "euroleague-women-25-26 (14)",
+    "eurocup-women-24-25 (8)",
+    "eurocup-women-10102 (8)"
+   ],
+   "ELW": {
+    "opp": "Kibirkstis-TOKS",
+    "pts": 26,
+    "event": "euroleague-women-25-26"
+   },
+   "ECW": {
+    "opp": "Sopron Basket",
+    "pts": 17,
+    "event": "eurocup-women-24-25"
+   }
+  },
+  "maewenn-poilve": {
+   "fiba": "345033-maewenn-poilve",
+   "events": [
+    "euroleague-women-25-26 (9)",
+    "euroleague-women-24-25 (2)",
+    "eurocup-women-208763 (3)"
+   ],
+   "ELW": {
+    "opp": "Kibirkstis-TOKS",
+    "pts": 0,
+    "event": "euroleague-women-25-26"
+   },
+   "ECW": {
+    "opp": "BBC Grengewald",
+    "pts": 2,
+    "event": "eurocup-women-208763"
+   }
+  },
+  "marie-paule-foppossi": {
+   "fiba": "204412-marie-paule-foppossi",
+   "events": [
+    "euroleague-women-25-26 (12)",
+    "euroleague-women-24-25 (4)",
+    "eurocup-women-24-25 (10)",
+    "eurocup-women-10102 (8)"
+   ],
+   "ELW": {
+    "opp": "Kibirkstis-TOKS",
+    "pts": 18,
+    "event": "euroleague-women-25-26"
+   },
+   "ECW": {
+    "opp": "BAXI Ferrol",
+    "pts": 14,
+    "event": "eurocup-women-24-25"
+   }
+  },
+  "rokia-bamba": {
+   "fiba": "369188-rokia-bamba",
+   "events": [
+    "euroleague-women-25-26 (4)"
+   ],
+   "ELW": {
+    "opp": "Kibirkstis-TOKS",
+    "pts": 0,
+    "event": "euroleague-women-25-26"
+   },
+   "ECW": null
+  },
+  "alexia-chery": {
+   "fiba": "204402-alexia-chery",
+   "events": [
+    "eurocup-women-25-26 (14)",
+    "euroleague-women-208762 (13)",
+    "eurocup-women-208498 (15)",
+    "eurocup-women-208435 (12)",
+    "euroleague-women-208292 (6)",
+    "euroleague-women-208138 (15)",
+    "euroleague-women-208047 (16)",
+    "euroleague-women-10849 (15)",
+    "euroleague-women-10101 (16)"
+   ],
+   "ELW": {
+    "opp": "CCC Polkowice",
+    "pts": 23,
+    "event": "euroleague-women-10849"
+   },
+   "ECW": {
+    "opp": "IDK Euskotren",
+    "pts": 22,
+    "event": "eurocup-women-208498"
+   }
+  },
+  "anna-ngo-ndjock": {
+   "fiba": "237450-anna-ngo-ndjock",
+   "events": [
+    "eurocup-women-25-26 (7)",
+    "eurocup-women-24-25 (12)",
+    "eurocup-women-10856 (11)"
+   ],
+   "ELW": null,
+   "ECW": {
+    "opp": "Movistar Estudiantes",
+    "pts": 32,
+    "event": "eurocup-women-25-26"
+   }
+  },
+  "awa-trasi": {
+   "fiba": "219449-awa-trasi",
+   "events": [],
+   "ELW": null,
+   "ECW": null
+  },
+  "bria-hartley": {
+   "fiba": "181916-bria-hartley",
+   "events": [
+    "euroleague-women-208762 (10)",
+    "eurocup-women-208763 (4)",
+    "euroleague-women-208434 (8)",
+    "eurocup-women-208139 (6)",
+    "euroleague-women-208047 (13)",
+    "eurocup-women-10856 (14)",
+    "eurocup-women-8111 (10)"
+   ],
+   "ELW": {
+    "opp": "Carolo Basket",
+    "pts": 30,
+    "event": "euroleague-women-208047"
+   },
+   "ECW": {
+    "opp": "ACS Sepsi",
+    "pts": 25,
+    "event": "eurocup-women-208139"
+   }
+  },
+  "eva-bach": {
+   "fiba": "425042-eva-bach",
+   "events": [],
+   "ELW": null,
+   "ECW": null
+  },
+  "maelie-butez": {
+   "fiba": "425044-maelie-butez",
+   "events": [],
+   "ELW": null,
+   "ECW": null
+  },
+  "manoe-cisse": {
+   "fiba": "272784-manoe-cisse",
+   "events": [
+    "euroleague-women-208499 (2)",
+    "eurocup-women-208498 (14)"
+   ],
+   "ELW": {
+    "opp": "Spar Girona",
+    "pts": 0,
+    "event": "euroleague-women-208499"
+   },
+   "ECW": {
+    "opp": "Roche Vendee Basket Club",
+    "pts": 8,
+    "event": "eurocup-women-208498"
+   }
+  },
+  "marie-michelle-milapie": {
+   "fiba": "191624-marie-michelle-milapie",
+   "events": [
+    "eurocup-women-25-26 (14)",
+    "eurocup-women-24-25 (11)",
+    "eurocup-women-208763 (8)",
+    "eurocup-women-208435 (8)",
+    "euroleague-women-208138 (16)",
+    "eurocup-women-208048 (8)",
+    "eurocup-women-10856 (10)",
+    "eurocup-women-10102 (6)",
+    "eurocup-women-9415 (11)",
+    "eurocup-women-8111 (3)"
+   ],
+   "ELW": {
+    "opp": "Dynamo Kursk",
+    "pts": 11,
+    "event": "euroleague-women-208138"
+   },
+   "ECW": {
+    "opp": "Kangoeroes Mechelen",
+    "pts": 23,
+    "event": "eurocup-women-208763"
+   }
+  },
+  "naema-kouadio": {
+   "fiba": "376021-naema-kouadio",
+   "events": [
+    "eurocup-women-25-26 (13)",
+    "euroleague-women-24-25 (4)",
+    "eurocup-women-24-25 (5)"
+   ],
+   "ELW": {
+    "opp": "Fenerbahce Opet",
+    "pts": 4,
+    "event": "euroleague-women-24-25"
+   },
+   "ECW": {
+    "opp": "Beroe Stara Zagora",
+    "pts": 18,
+    "event": "eurocup-women-25-26"
+   }
+  },
+  "stella-colas": {
+   "fiba": "320366-stella-colas",
+   "events": [
+    "eurocup-women-25-26 (8)"
+   ],
+   "ELW": null,
+   "ECW": {
+    "opp": "KSSSE ENEA AZS AJP Gorzów",
+    "pts": 7,
+    "event": "eurocup-women-25-26"
+   }
+  },
+  "migna-toure": {
+   "fiba": "175762-migna-toure",
+   "events": [
+    "euroleague-women-25-26 (2)",
+    "eurocup-women-25-26 (8)",
+    "eurocup-women-24-25 (12)",
+    "eurocup-women-208763 (8)",
+    "eurocup-women-208498 (11)",
+    "euroleague-women-208434 (16)",
+    "eurocup-women-208139 (11)",
+    "eurocup-women-208048 (7)",
+    "eurocup-women-10102 (8)",
+    "euroleague-women-7038 (11)"
+   ],
+   "ELW": {
+    "opp": "UMMC Ekaterinburg",
+    "pts": 18,
+    "event": "euroleague-women-208434"
+   },
+   "ECW": {
+    "opp": "Crvena Zvezda MTS",
+    "pts": 23,
+    "event": "eurocup-women-208498"
+   }
+  },
+  "pauline-astier": {
+   "fiba": "254398-pauline-astier",
+   "events": [
+    "euroleague-women-25-26 (14)",
+    "euroleague-women-24-25 (15)",
+    "eurocup-women-208763 (9)",
+    "euroleague-women-208499 (16)",
+    "euroleague-women-208434 (2)",
+    "eurocup-women-208435 (15)",
+    "euroleague-women-208292 (6)",
+    "euroleague-women-208138 (8)"
+   ],
+   "ELW": {
+    "opp": "Perfumerias Avenida",
+    "pts": 22,
+    "event": "euroleague-women-24-25"
+   },
+   "ECW": {
+    "opp": "BBC Grengewald",
+    "pts": 16,
+    "event": "eurocup-women-208763"
+   }
+  },
+  "aminata-gueye": {
+   "fiba": "269523-aminata-gueye",
+   "events": [
+    "euroleague-women-25-26 (19)",
+    "euroleague-women-24-25 (2)",
+    "eurocup-women-24-25 (10)",
+    "euroleague-women-208762 (19)"
+   ],
+   "ELW": {
+    "opp": "Basket Landes",
+    "pts": 17,
+    "event": "euroleague-women-25-26"
+   },
+   "ECW": {
+    "opp": "CSM Constanta",
+    "pts": 23,
+    "event": "eurocup-women-24-25"
+   }
+  },
+  "janelle-salaun": {
+   "fiba": "237521-janelle-salaun",
+   "events": [
+    "euroleague-women-25-26 (13)",
+    "euroleague-women-24-25 (15)",
+    "euroleague-women-208762 (19)",
+    "euroleague-women-208499 (2)",
+    "eurocup-women-208498 (14)",
+    "eurocup-women-208435 (10)",
+    "eurocup-women-208293 (5)",
+    "eurocup-women-208139 (11)"
+   ],
+   "ELW": {
+    "opp": "Perfumerias Avenida",
+    "pts": 24,
+    "event": "euroleague-women-24-25"
+   },
+   "ECW": {
+    "opp": "Dinamo Banco di Sardegna",
+    "pts": 16,
+    "event": "eurocup-women-208498"
+   }
+  },
+  "jayssie-de-pina": {
+   "fiba": "392920-jayssie-de-pina",
+   "events": [],
+   "ELW": null,
+   "ECW": null
+  },
+  "kendra-chery": {
+   "fiba": "226144-kendra-chery",
+   "events": [
+    "euroleague-women-25-26 (2)",
+    "eurocup-women-25-26 (4)",
+    "euroleague-women-208762 (14)",
+    "euroleague-women-208499 (13)",
+    "euroleague-women-208434 (14)",
+    "eurocup-women-208435 (2)",
+    "euroleague-women-208292 (6)",
+    "eurocup-women-208139 (7)",
+    "eurocup-women-208048 (14)"
+   ],
+   "ELW": {
+    "opp": "Villeneuve d'Ascq LM",
+    "pts": 13,
+    "event": "euroleague-women-208762"
+   },
+   "ECW": {
+    "opp": "BCF Elfic Fribourg Basket",
+    "pts": 13,
+    "event": "eurocup-women-208139"
+   }
+  },
+  "nina-guilbaud": {
+   "fiba": "427794-nina-guilbaud",
+   "events": [],
+   "ELW": null,
+   "ECW": null
+  },
+  "liya-tetka": {
+   "fiba": "392929-liya-tetka",
+   "events": [],
+   "ELW": null,
+   "ECW": null
+  },
+  "abigail-dia": {
+   "fiba": "419023-abigail-dia",
+   "events": [],
+   "ELW": null,
+   "ECW": null
+  },
+  "helene-jakovljevic": {
+   "fiba": "226157-helene-jakovljevic",
+   "events": [
+    "euroleague-women-208047 (16)",
+    "euroleague-women-10849 (7)",
+    "eurocup-women-10856 (2)",
+    "euroleague-women-10101 (2)"
+   ],
+   "ELW": {
+    "opp": "Famila Schio",
+    "pts": 11,
+    "event": "euroleague-women-208047"
+   },
+   "ECW": {
+    "opp": "Hatay BB",
+    "pts": 0,
+    "event": "eurocup-women-10856"
+   }
+  }
+ }
+}

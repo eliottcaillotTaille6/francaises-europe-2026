@@ -136,7 +136,16 @@
       "min": 24.8,
       "sec": 1487
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ELW",
+      "flag": "new",
+      "prev": {
+       "opp": "Beretta Famila Schio",
+       "pts": 14,
+       "event": "euroleague-women-25-26"
+      }
+     }
     },
     "tenin-magassa": {
      "player_id": "tenin-magassa",
@@ -258,7 +267,16 @@
       "min": 25.4,
       "sec": 1525
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ELW",
+      "flag": "new",
+      "prev": {
+       "opp": "Tango Bourges Basket",
+       "pts": 15,
+       "event": "euroleague-women-25-26"
+      }
+     }
     }
    },
    "videos_checked": "2026-11-03",
@@ -329,7 +347,16 @@
       "min": 23.9,
       "sec": 1432
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ECW",
+      "flag": "equal",
+      "prev": {
+       "opp": "Castors Braine",
+       "pts": 10,
+       "event": "eurocup-women-24-25"
+      }
+     }
     }
    },
    "videos_checked": "2026-11-03",
@@ -771,7 +798,16 @@
       "min": 33,
       "sec": 1981
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ELW",
+      "flag": "new",
+      "prev": {
+       "pts": 21,
+       "opp": "Kibirkstis-TOKS Vilnius",
+       "event": "saison 2026-27"
+      }
+     }
     }
    },
    "videos_checked": "2026-11-03",
@@ -969,7 +1005,16 @@
       "min": 28.6,
       "sec": 1714
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ELW",
+      "flag": "new",
+      "prev": {
+       "pts": 15,
+       "opp": "Flammes Carolo Basket Ardennes",
+       "event": "saison 2026-27"
+      }
+     }
     },
     "tenin-magassa": {
      "player_id": "tenin-magassa",
@@ -1233,7 +1278,16 @@
       "min": 14.9,
       "sec": 894
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ECW",
+      "flag": "equal",
+      "prev": {
+       "pts": 10,
+       "opp": "BK Levharti Chomutov",
+       "event": "saison 2026-27"
+      }
+     }
     },
     "clarisse-legrand": {
      "player_id": "clarisse-legrand",
@@ -1289,7 +1343,16 @@
       "min": 20.3,
       "sec": 1217
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ECW",
+      "flag": "new",
+      "prev": {
+       "pts": 10,
+       "opp": "BK Levharti Chomutov",
+       "event": "saison 2026-27"
+      }
+     }
     },
     "ana-maria-filip": {
      "player_id": "ana-maria-filip",
@@ -2043,7 +2106,16 @@
       "min": 35.1,
       "sec": 2105
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ECW",
+      "flag": "new",
+      "prev": {
+       "opp": "Haukar",
+       "pts": 19,
+       "event": "eurocup-women-208435"
+      }
+     }
     },
     "janice-albert": {
      "player_id": "janice-albert",
@@ -3144,7 +3216,16 @@
       "min": 21,
       "sec": 1258
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ECW",
+      "flag": "new",
+      "prev": {
+       "opp": "Athinaikos Qualco",
+       "pts": 6,
+       "event": "eurocup-women-25-26"
+      }
+     }
     },
     "maye-toure": {
      "player_id": "maye-toure",
@@ -3377,7 +3458,16 @@
       "min": 31.9,
       "sec": 1915
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ECW",
+      "flag": "new",
+      "prev": {
+       "opp": "KSSSE ENEA AZS AJP Gorzów",
+       "pts": 7,
+       "event": "eurocup-women-25-26"
+      }
+     }
     },
     "naema-kouadio": {
      "player_id": "naema-kouadio",
@@ -3825,7 +3915,16 @@
       "min": 38,
       "sec": 2278
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ECW",
+      "flag": "new",
+      "prev": {
+       "opp": "UFAB49",
+       "pts": 8,
+       "event": "eurocup-women-25-26"
+      }
+     }
     }
    },
    "videos_checked": "2026-11-03",
@@ -5233,7 +5332,16 @@
       "min": 23,
       "sec": 1378
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ELW",
+      "flag": "new",
+      "prev": {
+       "pts": 8,
+       "opp": "Valencia Basket Club",
+       "event": "saison 2026-27"
+      }
+     }
     },
     "leila-lacan": {
      "player_id": "leila-lacan",
@@ -5397,7 +5505,16 @@
       "min": 25.5,
       "sec": 1528
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ECW",
+      "flag": "new",
+      "prev": {
+       "pts": 10,
+       "opp": "BK Levharti Chomutov",
+       "event": "saison 2026-27"
+      }
+     }
     },
     "clarisse-legrand": {
      "player_id": "clarisse-legrand",
@@ -5425,7 +5542,16 @@
       "min": 19.9,
       "sec": 1195
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ECW",
+      "flag": "new",
+      "prev": {
+       "pts": 8,
+       "opp": "BK Levharti Chomutov",
+       "event": "saison 2026-27"
+      }
+     }
     },
     "blanche-mavambou": {
      "player_id": "blanche-mavambou",
@@ -5537,7 +5663,16 @@
       "min": 29.1,
       "sec": 1744
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ECW",
+      "flag": "new",
+      "prev": {
+       "opp": "Sopron Basket",
+       "pts": 12,
+       "event": "eurocup-women-24-25"
+      }
+     }
     },
     "assitan-kone": {
      "player_id": "assitan-kone",
@@ -5716,7 +5851,16 @@
       "min": 28.1,
       "sec": 1688
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ELW",
+      "flag": "new",
+      "prev": {
+       "opp": "Basket Landes",
+       "pts": 16,
+       "event": "euroleague-women-25-26"
+      }
+     }
     }
    },
    "videos_checked": "2026-11-03",
@@ -6046,7 +6190,16 @@
       "min": 31.8,
       "sec": 1906
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ELW",
+      "flag": "new",
+      "prev": {
+       "opp": "Galatasaray Cagdas Faktoring",
+       "pts": 16,
+       "event": "euroleague-women-25-26"
+      }
+     }
     },
     "coline-franchelin": {
      "player_id": "coline-franchelin",
@@ -6074,7 +6227,16 @@
       "min": 30.7,
       "sec": 1842
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ELW",
+      "flag": "equal",
+      "prev": {
+       "pts": 16,
+       "opp": "Umana Reyer Venice",
+       "event": "saison 2026-27"
+      }
+     }
     },
     "tenin-magassa": {
      "player_id": "tenin-magassa",
@@ -6277,7 +6439,16 @@
       "min": 28.9,
       "sec": 1733
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ELW",
+      "flag": "new",
+      "prev": {
+       "opp": "Kibirkstis-TOKS",
+       "pts": 18,
+       "event": "euroleague-women-25-26"
+      }
+     }
     },
     "maeva-djaldi-tabdi": {
      "player_id": "maeva-djaldi-tabdi",
@@ -6361,7 +6532,16 @@
       "min": 31.1,
       "sec": 1866
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ELW",
+      "flag": "new",
+      "prev": {
+       "opp": "Spar Girona",
+       "pts": 12,
+       "event": "euroleague-women-25-26"
+      }
+     }
     },
     "clarince-djaldi-tabdi": {
      "player_id": "clarince-djaldi-tabdi",
@@ -6595,7 +6775,16 @@
       "min": 26.4,
       "sec": 1582
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ECW",
+      "flag": "new",
+      "prev": {
+       "opp": "KP Brno",
+       "pts": 18,
+       "event": "eurocup-women-208435"
+      }
+     }
     }
    },
    "videos_checked": "2026-11-04",
@@ -6726,7 +6915,16 @@
       "min": 22.7,
       "sec": 1364
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ECW",
+      "flag": "equal",
+      "prev": {
+       "opp": "KSSSE ENEA AZS AJP Gorzów",
+       "pts": 14,
+       "event": "eurocup-women-25-26"
+      }
+     }
     },
     "louise-bussiere": {
      "player_id": "louise-bussiere",
@@ -7249,7 +7447,16 @@
       "min": 25,
       "sec": 1498
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ECW",
+      "flag": "new",
+      "prev": {
+       "pts": 9,
+       "opp": "ENEA AZS Politechnika Poznan",
+       "event": "saison 2026-27"
+      }
+     }
     },
     "hawa-komara": {
      "player_id": "hawa-komara",
@@ -8032,7 +8239,16 @@
       "min": 19.1,
       "sec": 1148
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ELW",
+      "flag": "new",
+      "prev": {
+       "pts": 4,
+       "opp": "Casademont Zaragoza",
+       "event": "saison 2026-27"
+      }
+     }
     },
     "camille-droguet": {
      "player_id": "camille-droguet",
@@ -8088,7 +8304,16 @@
       "min": 29.9,
       "sec": 1795
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ELW",
+      "flag": "new",
+      "prev": {
+       "pts": 6,
+       "opp": "Casademont Zaragoza",
+       "event": "saison 2026-27"
+      }
+     }
     },
     "emma-peytour": {
      "player_id": "emma-peytour",
@@ -9165,7 +9390,16 @@
       "min": 26.2,
       "sec": 1569
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ECW",
+      "flag": "new",
+      "prev": {
+       "pts": 9,
+       "opp": "AEL Limassol",
+       "event": "saison 2026-27"
+      }
+     }
     }
    },
    "videos_checked": "2026-11-11",
@@ -9258,7 +9492,16 @@
       "min": 29,
       "sec": 1737
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ELW",
+      "flag": "equal",
+      "prev": {
+       "opp": "UMMC Ekaterinburg",
+       "pts": 18,
+       "event": "euroleague-women-208434"
+      }
+     }
     }
    },
    "videos_checked": "2026-11-03",
@@ -10324,7 +10567,16 @@
       "min": 36.2,
       "sec": 2172
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ECW",
+      "flag": "new",
+      "prev": {
+       "pts": 10,
+       "opp": "BCF Elfic Fribourg",
+       "event": "saison 2026-27"
+      }
+     }
     },
     "hawa-komara": {
      "player_id": "hawa-komara",
@@ -10905,7 +11157,16 @@
       "min": 23.7,
       "sec": 1423
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ELW",
+      "flag": "new",
+      "prev": {
+       "opp": "Sopron Basket",
+       "pts": 13,
+       "event": "euroleague-women-25-26"
+      }
+     }
     },
     "wallen-rhennam-vainqueur": {
      "player_id": "wallen-rhennam-vainqueur",
@@ -10961,7 +11222,16 @@
       "min": 27.1,
       "sec": 1626
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ELW",
+      "flag": "new",
+      "prev": {
+       "opp": "Sopron Basket",
+       "pts": 14,
+       "event": "euroleague-women-25-26"
+      }
+     }
     },
     "vaciana-gomis": {
      "player_id": "vaciana-gomis",
@@ -11646,7 +11916,16 @@
       "min": 30.3,
       "sec": 1816
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ELW",
+      "flag": "equal",
+      "prev": {
+       "opp": "Atomeromu KSC Szekszard",
+       "pts": 20,
+       "event": "euroleague-women-208499"
+      }
+     }
     },
     "anna-mane": {
      "player_id": "anna-mane",
@@ -11848,7 +12127,16 @@
       "min": 30.1,
       "sec": 1808
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ECW",
+      "flag": "new",
+      "prev": {
+       "opp": "Iraklis STIHL",
+       "pts": 16,
+       "event": "eurocup-women-24-25"
+      }
+     }
     },
     "axelle-merceron": {
      "player_id": "axelle-merceron",
@@ -12063,7 +12351,16 @@
       "min": 23.3,
       "sec": 1398
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ECW",
+      "flag": "new",
+      "prev": {
+       "pts": 8,
+       "opp": "AEL Limassol",
+       "event": "saison 2026-27"
+      }
+     }
     },
     "lola-dely": {
      "player_id": "lola-dely",
@@ -12260,7 +12557,16 @@
       "min": 23.1,
       "sec": 1387
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ECW",
+      "flag": "new",
+      "prev": {
+       "pts": 9,
+       "opp": "Villeneuve d'Ascq Lille Metropole",
+       "event": "saison 2026-27"
+      }
+     }
     },
     "awa-trasi": {
      "player_id": "awa-trasi",
@@ -12288,7 +12594,16 @@
       "min": 27.7,
       "sec": 1661
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ECW",
+      "flag": "new",
+      "prev": {
+       "pts": 13,
+       "opp": "Villeneuve d'Ascq Lille Metropole",
+       "event": "saison 2026-27"
+      }
+     }
     },
     "eva-bach": {
      "player_id": "eva-bach",
@@ -13054,7 +13369,16 @@
       "min": 23.4,
       "sec": 1401
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ECW",
+      "flag": "new",
+      "prev": {
+       "pts": 6,
+       "opp": "Panathlitikos A.C. Sykeon",
+       "event": "saison 2026-27"
+      }
+     }
     }
    },
    "videos_checked": "2026-11-18",
@@ -14517,7 +14841,16 @@
       "min": 22.6,
       "sec": 1354
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ELW",
+      "flag": "new",
+      "prev": {
+       "pts": 13,
+       "opp": "CS Rapid Bucuresti",
+       "event": "saison 2026-27"
+      }
+     }
     },
     "leila-lacan": {
      "player_id": "leila-lacan",
@@ -15305,7 +15638,16 @@
       "min": 32.2,
       "sec": 1931
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ECW",
+      "flag": "new",
+      "prev": {
+       "pts": 12,
+       "opp": "Autosped BCC Castelnuovo Scrivia",
+       "event": "saison 2026-27"
+      }
+     }
     },
     "hawa-komara": {
      "player_id": "hawa-komara",
@@ -15621,7 +15963,16 @@
       "min": 19.5,
       "sec": 1167
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ECW",
+      "flag": "new",
+      "prev": {
+       "opp": "KSSSE ENEA AZS AJP Gorzów",
+       "pts": 14,
+       "event": "eurocup-women-25-26"
+      }
+     }
     },
     "liya-tetka": {
      "player_id": "liya-tetka",
@@ -15705,7 +16056,16 @@
       "min": 27.7,
       "sec": 1659
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ECW",
+      "flag": "new",
+      "prev": {
+       "pts": 8,
+       "opp": "Charnay Basket Bourgogne SUD",
+       "event": "saison 2026-27"
+      }
+     }
     },
     "binta-drame": {
      "player_id": "binta-drame",
@@ -15771,7 +16131,16 @@
       "min": 21.8,
       "sec": 1309
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ECW",
+      "flag": "new",
+      "prev": {
+       "pts": 10,
+       "opp": "Helsinki Basketball Academy",
+       "event": "saison 2026-27"
+      }
+     }
     },
     "lola-dely": {
      "player_id": "lola-dely",
@@ -16915,7 +17284,16 @@
       "min": 19,
       "sec": 1139
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ECW",
+      "flag": "equal",
+      "prev": {
+       "opp": "KSSSE ENEA AZS AJP Gorzów",
+       "pts": 24,
+       "event": "eurocup-women-25-26"
+      }
+     }
     },
     "sarah-cisse": {
      "player_id": "sarah-cisse",
@@ -18804,7 +19182,16 @@
       "min": 22.8,
       "sec": 1367
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ELW",
+      "flag": "new",
+      "prev": {
+       "pts": 15,
+       "opp": "Emlak Konut Spor Kulübü",
+       "event": "saison 2026-27"
+      }
+     }
     },
     "clarince-djaldi-tabdi": {
      "player_id": "clarince-djaldi-tabdi",
@@ -19035,7 +19422,16 @@
       "min": 31.3,
       "sec": 1876
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ECW",
+      "flag": "equal",
+      "prev": {
+       "pts": 14,
+       "opp": "Villeneuve d'Ascq Lille Metropole",
+       "event": "saison 2026-27"
+      }
+     }
     },
     "naema-kouadio": {
      "player_id": "naema-kouadio",
@@ -19691,7 +20087,16 @@
       "min": 45.3,
       "sec": 2715
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ECW",
+      "flag": "new",
+      "prev": {
+       "opp": "Athinaikos Qualco",
+       "pts": 15,
+       "event": "eurocup-women-25-26"
+      }
+     }
     },
     "camille-sevaux": {
      "player_id": "camille-sevaux",
@@ -20190,7 +20595,16 @@
       "min": 28,
       "sec": 1680
      },
-     "source": "fiba"
+     "source": "fiba",
+     "record": {
+      "comp": "ECW",
+      "flag": "equal",
+      "prev": {
+       "opp": "KSSSE ENEA AZS AJP Gorzów",
+       "pts": 24,
+       "event": "eurocup-women-25-26"
+      }
+     }
     },
     "sarah-cisse": {
      "player_id": "sarah-cisse",

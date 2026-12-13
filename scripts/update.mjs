@@ -11,6 +11,7 @@ import { boxscore } from './lib/boxscore.mjs';
 import { competitionGames, gamePage, valueAfter } from './lib/fiba.mjs';
 import { findVideos, similarity } from './lib/youtube.mjs';
 import { fetchText } from './lib/http.mjs';
+import { addRecords } from './lib/records.mjs';
 
 const comps = JSON.parse(fs.readFileSync('config/competitions.json', 'utf8')).competitions;
 // Joueuses écartées définitivement (config/site.json → excluded_players par id, excluded_fiba_ids par n° FIBA) :
@@ -194,6 +195,8 @@ for (const p of players) {
 if (pageErrors.length) missing.push(`- Fiches FIBA non trouvées :\n${pageErrors.map((x) => `  - ${x}`).join('\n')}`);
 
 const list = [...games.values()].sort((a, b) => a.tipoff_utc.localeCompare(b.tipoff_utc));
+// records de points en EuroLeague / EuroCup (encarts des cartes), d'après les fiches FIBA des saisons passées
+for (const e of await addRecords(list, players, comps.map((c) => c.slug))) console.log(`  ! ${e}`);
 fs.writeFileSync(GAMES, JSON.stringify({ updated: new Date().toISOString(), season: '2026-27', games: list }, null, 1) + '\n');
 fs.writeFileSync('data/players.json', JSON.stringify(players, null, 1) + '\n');
 fs.writeFileSync('data/missing-games.md', `# Matchs non publiés\n\nMatchs joués avec une Française dans l'effectif, mais sans box score fiable.\n\n${missing.length ? missing.join('\n') : 'Aucun.'}\n`);

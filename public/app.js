@@ -29,6 +29,16 @@ const POSTES = {
 const poste = (p) => POSTES[p] ?? p ?? '';
 const compName = (code) => state.comps[code]?.name ?? code;
 const teamName = (t) => t.short || t.name; // nom d'usage du club (le nom officiel est souvent plus long)
+// Record de points dans la compétition (data/records.json : fiches FIBA des saisons passées + saison en cours)
+const RECORD_NAMES = { ELW: 'EuroLeague', ECW: 'EuroCup' };
+const recordBadge = (l) => {
+  const r = l.record;
+  if (!r?.flag) return '';
+  const name = RECORD_NAMES[r.comp] ?? r.comp;
+  const tip = `${r.flag === 'equal' ? 'Égale son' : 'Nouveau'} record de points en ${name}`
+    + (r.prev ? ` · ancien record : ${r.prev.pts} pts (${[r.prev.opp, /(\d{2}-\d{2})$/.exec(r.prev.event ?? '')?.[1] ?? (/saison/.test(r.prev.event ?? '') ? 'cette saison' : '')].filter(Boolean).join(', ')})` : '');
+  return `<span class="badge record" title="${esc(tip)}">${r.flag === 'equal' ? `Égale record ${name}` : `Record ${name}`}</span>`;
+};
 const compBadge = (g) => `<span class="badge comp" title="${esc(compName(g.competition))}">${esc(g.competition === 'ELW' ? 'EuroLeague' : g.competition === 'ECW' ? 'EuroCup' : g.competition)}</span>`;
 
 // Mode éditeur : activé une fois par appareil en ouvrant le site avec ?admin (désactivé avec ?admin=0).
@@ -229,7 +239,7 @@ function cardHTML(g, l) {
     </div>
     ${gameMeta(g, l)}
     ${statlineHTML(s)}
-    <div class="badges">${tags.map((t) => `<span class="badge accent">${esc(t)}</span>`).join('')}${l.starter ? '<span class="badge">Titulaire</span>' : '<span class="badge">Remplaçante</span>'}${compBadge(g)}</div>
+    <div class="badges">${tags.map((t) => `<span class="badge accent">${esc(t)}</span>`).join('')}${l.starter ? '<span class="badge">Titulaire</span>' : '<span class="badge">Remplaçante</span>'}${compBadge(g)}${recordBadge(l)}</div>
     ${linksHTML(g, l)}
   </article>`;
 }
