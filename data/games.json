@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:30:29.235Z",
+ "updated": "2026-12-16T21:15:39.730Z",
  "season": "2026-27",
  "games": [
   {
@@ -20887,6 +20887,12 @@
     "channel": "@euroleaguewomen",
     "duration_s": 7797,
     "kind": "full"
+   },
+   "highlights": {
+    "url": "https://www.youtube.com/watch?v=st5KdVnVyTw",
+    "title": "Kibirkstis-TOKS v Galatasaray Cagdas Faktoring | Full Game Highlights | EuroLeague Women 2026-27",
+    "channel": "@euroleaguewomen",
+    "duration_s": 660
    }
   },
   {
@@ -21198,6 +21204,676 @@
     "channel": "@euroleaguewomen",
     "duration_s": 6904,
     "kind": "full"
+   },
+   "highlights": {
+    "url": "https://www.youtube.com/watch?v=6aD4o7XZljo",
+    "title": "Fenerbahce Tarfin v Tango Bourges Basket | Full Game Highlights | EuroLeague Women 2026-27",
+    "channel": "@euroleaguewomen",
+    "duration_s": 660
+   }
+  },
+  {
+   "id": "ELW-135210",
+   "final": true,
+   "competition": "ELW",
+   "round": "Regular Season - Second Round",
+   "group": "E",
+   "date": "2026-12-16",
+   "tipoff_utc": "2026-12-16T18:30:00Z",
+   "venue": "Espace Francois Mitterrand, Mont de Marsan",
+   "home": {
+    "name": "Basket Landes",
+    "short": "Basket Landes",
+    "code": "BLA",
+    "score": 54
+   },
+   "away": {
+    "name": "Beretta Famila Schio",
+    "short": "Beretta Famila Schio",
+    "code": "SCH",
+    "score": 55
+   },
+   "links": {
+    "game": "https://www.fiba.basketball/en/events/euroleague-women-26-27/games/135210-BLA-SCH",
+    "boxscore": "https://www.fiba.basketball/en/events/euroleague-women-26-27/games/135210-BLA-SCH#boxscore",
+    "pbp": "https://www.fiba.basketball/en/events/euroleague-women-26-27/games/135210-BLA-SCH#playByPlay"
+   },
+   "lines": {
+    "emma-dechanoz": {
+     "player_id": "emma-dechanoz",
+     "team": "Basket Landes",
+     "side": "home",
+     "jersey": "4",
+     "status": "dnp",
+     "starter": false,
+     "stats": null,
+     "source": "fiba"
+    },
+    "marie-pardon": {
+     "player_id": "marie-pardon",
+     "team": "Basket Landes",
+     "side": "home",
+     "jersey": "5",
+     "status": "played",
+     "starter": false,
+     "stats": {
+      "pts": 6,
+      "fgm": 3,
+      "fga": 6,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 0,
+      "reb": 0,
+      "ast": 2,
+      "stl": 3,
+      "blk": 0,
+      "to": 1,
+      "pf": 0,
+      "min": 25.7,
+      "sec": 1541
+     },
+     "source": "fiba"
+    },
+    "sophia-elenga": {
+     "player_id": "sophia-elenga",
+     "team": "Basket Landes",
+     "side": "home",
+     "jersey": "6",
+     "status": "played",
+     "starter": true,
+     "stats": {
+      "pts": 2,
+      "fgm": 1,
+      "fga": 2,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 1,
+      "dreb": 1,
+      "reb": 2,
+      "ast": 3,
+      "stl": 1,
+      "blk": 0,
+      "to": 0,
+      "pf": 1,
+      "min": 17.1,
+      "sec": 1025
+     },
+     "source": "fiba"
+    },
+    "camille-droguet": {
+     "player_id": "camille-droguet",
+     "team": "Basket Landes",
+     "side": "home",
+     "jersey": "7",
+     "status": "played",
+     "starter": true,
+     "stats": {
+      "pts": 4,
+      "fgm": 2,
+      "fga": 7,
+      "tpm": 0,
+      "tpa": 2,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 3,
+      "reb": 3,
+      "ast": 2,
+      "stl": 1,
+      "blk": 1,
+      "to": 3,
+      "pf": 3,
+      "min": 25.2,
+      "sec": 1510
+     },
+     "source": "fiba"
+    },
+    "mariama-daramy": {
+     "player_id": "mariama-daramy",
+     "team": "Basket Landes",
+     "side": "home",
+     "jersey": "9",
+     "status": "played",
+     "starter": false,
+     "stats": {
+      "pts": 5,
+      "fgm": 1,
+      "fga": 3,
+      "tpm": 0,
+      "tpa": 1,
+      "ftm": 3,
+      "fta": 4,
+      "oreb": 0,
+      "dreb": 5,
+      "reb": 5,
+      "ast": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 1,
+      "pf": 2,
+      "min": 18.2,
+      "sec": 1090
+     },
+     "source": "fiba"
+    },
+    "emma-peytour": {
+     "player_id": "emma-peytour",
+     "team": "Basket Landes",
+     "side": "home",
+     "jersey": "10",
+     "status": "played",
+     "starter": false,
+     "stats": {
+      "pts": 0,
+      "fgm": 0,
+      "fga": 3,
+      "tpm": 0,
+      "tpa": 3,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 1,
+      "reb": 1,
+      "ast": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "pf": 1,
+      "min": 10.9,
+      "sec": 653
+     },
+     "source": "fiba"
+    },
+    "sixtine-macquet": {
+     "player_id": "sixtine-macquet",
+     "team": "Basket Landes",
+     "side": "home",
+     "jersey": "13",
+     "status": "played",
+     "starter": false,
+     "stats": {
+      "pts": 4,
+      "fgm": 2,
+      "fga": 4,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 0,
+      "fta": 1,
+      "oreb": 1,
+      "dreb": 1,
+      "reb": 2,
+      "ast": 1,
+      "stl": 0,
+      "blk": 1,
+      "to": 2,
+      "pf": 4,
+      "min": 12.1,
+      "sec": 725
+     },
+     "source": "fiba"
+    },
+    "aminata-diagne": {
+     "player_id": "aminata-diagne",
+     "team": "Basket Landes",
+     "side": "home",
+     "jersey": "14",
+     "status": "dnp",
+     "starter": false,
+     "stats": null,
+     "source": "fiba"
+    },
+    "leana-dosso": {
+     "player_id": "leana-dosso",
+     "team": "Basket Landes",
+     "side": "home",
+     "jersey": "",
+     "status": "absent",
+     "starter": false,
+     "stats": null,
+     "source": "fiba"
+    }
+   },
+   "videos_checked": "2026-12-16",
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=K8bn7v_Vzzo",
+    "title": "Basket Landes v Beretta Famila Schio | Full Basketball Game | EuroLeague Women 2026-27",
+    "channel": "@euroleaguewomen",
+    "duration_s": 7366,
+    "kind": "full"
+   },
+   "highlights": {
+    "url": "https://www.youtube.com/watch?v=_vGNgWXx7Bs",
+    "title": "Basket Landes v Beretta Famila Schio | Full Game Highlights | EuroLeague Women 2026-27",
+    "channel": "@euroleaguewomen",
+    "duration_s": 656
+   }
+  },
+  {
+   "id": "ELW-135227",
+   "final": true,
+   "competition": "ELW",
+   "round": "Regular Season - Second Round",
+   "group": "F",
+   "date": "2026-12-16",
+   "tipoff_utc": "2026-12-16T18:30:00Z",
+   "venue": "Roig Arena, Valencia",
+   "home": {
+    "name": "Valencia Basket Club",
+    "short": "Valencia Basket Club",
+    "code": "VBC",
+    "score": 88
+   },
+   "away": {
+    "name": "Emlak Konut Spor Kulübü",
+    "short": "Emlak Konut",
+    "code": "EKSK",
+    "score": 64
+   },
+   "links": {
+    "game": "https://www.fiba.basketball/en/events/euroleague-women-26-27/games/135227-VBC-EKSK",
+    "boxscore": "https://www.fiba.basketball/en/events/euroleague-women-26-27/games/135227-VBC-EKSK#boxscore",
+    "pbp": "https://www.fiba.basketball/en/events/euroleague-women-26-27/games/135227-VBC-EKSK#playByPlay"
+   },
+   "lines": {
+    "kendra-chery": {
+     "player_id": "kendra-chery",
+     "team": "Valencia Basket Club",
+     "side": "home",
+     "jersey": "7",
+     "status": "played",
+     "starter": false,
+     "stats": {
+      "pts": 3,
+      "fgm": 1,
+      "fga": 1,
+      "tpm": 1,
+      "tpa": 1,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 0,
+      "reb": 0,
+      "ast": 1,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "pf": 1,
+      "min": 4.1,
+      "sec": 248
+     },
+     "source": "fiba"
+    }
+   },
+   "videos_checked": "2026-12-16",
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=qSQnEmBlNDU",
+    "title": "Regular Season | Valencia Basket Club v Emlak Konut | Full Basketball Game | EuroLeague Women2026-27",
+    "channel": "@euroleaguewomen",
+    "duration_s": 7770,
+    "kind": "full"
+   }
+  },
+  {
+   "id": "ELW-135228",
+   "final": true,
+   "competition": "ELW",
+   "round": "Regular Season - Second Round",
+   "group": "F",
+   "date": "2026-12-16",
+   "tipoff_utc": "2026-12-16T18:30:00Z",
+   "venue": "Guinguette Arena, Charleville-Mézères",
+   "home": {
+    "name": "Flammes Carolo Basket Ardennes",
+    "short": "Flammes Carolo Basket",
+    "code": "FCB",
+    "score": 84
+   },
+   "away": {
+    "name": "ZVVZ USK Praha",
+    "short": "ZVVZ USK Praha",
+    "code": "USK",
+    "score": 73
+   },
+   "links": {
+    "game": "https://www.fiba.basketball/en/events/euroleague-women-26-27/games/135228-FCB-USK",
+    "boxscore": "https://www.fiba.basketball/en/events/euroleague-women-26-27/games/135228-FCB-USK#boxscore",
+    "pbp": "https://www.fiba.basketball/en/events/euroleague-women-26-27/games/135228-FCB-USK#playByPlay"
+   },
+   "lines": {
+    "noemie-brochant": {
+     "player_id": "noemie-brochant",
+     "team": "Flammes Carolo Basket",
+     "side": "home",
+     "jersey": "1",
+     "status": "played",
+     "starter": true,
+     "stats": {
+      "pts": 25,
+      "fgm": 9,
+      "fga": 15,
+      "tpm": 5,
+      "tpa": 10,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 3,
+      "reb": 3,
+      "ast": 5,
+      "stl": 1,
+      "blk": 0,
+      "to": 2,
+      "pf": 1,
+      "min": 28.3,
+      "sec": 1697
+     },
+     "source": "fiba",
+     "record": {
+      "comp": "ELW",
+      "flag": "new",
+      "prev": {
+       "pts": 17,
+       "opp": "Valencia Basket Club",
+       "event": "saison 2026-27"
+      }
+     }
+    },
+    "coline-franchelin": {
+     "player_id": "coline-franchelin",
+     "team": "Flammes Carolo Basket",
+     "side": "home",
+     "jersey": "2",
+     "status": "played",
+     "starter": true,
+     "stats": {
+      "pts": 16,
+      "fgm": 4,
+      "fga": 12,
+      "tpm": 1,
+      "tpa": 5,
+      "ftm": 7,
+      "fta": 7,
+      "oreb": 1,
+      "dreb": 6,
+      "reb": 7,
+      "ast": 11,
+      "stl": 2,
+      "blk": 0,
+      "to": 1,
+      "pf": 0,
+      "min": 35.4,
+      "sec": 2125
+     },
+     "source": "fiba",
+     "record": {
+      "comp": "ELW",
+      "flag": "equal",
+      "prev": {
+       "pts": 16,
+       "opp": "Umana Reyer Venice",
+       "event": "saison 2026-27"
+      }
+     }
+    },
+    "tenin-magassa": {
+     "player_id": "tenin-magassa",
+     "team": "Flammes Carolo Basket",
+     "side": "home",
+     "jersey": "6",
+     "status": "played",
+     "starter": true,
+     "stats": {
+      "pts": 4,
+      "fgm": 2,
+      "fga": 2,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 2,
+      "dreb": 3,
+      "reb": 5,
+      "ast": 2,
+      "stl": 0,
+      "blk": 0,
+      "to": 2,
+      "pf": 4,
+      "min": 20.8,
+      "sec": 1248
+     },
+     "source": "fiba"
+    },
+    "isabelle-strunc": {
+     "player_id": "isabelle-strunc",
+     "team": "Flammes Carolo Basket",
+     "side": "home",
+     "jersey": "8",
+     "status": "played",
+     "starter": false,
+     "stats": {
+      "pts": 0,
+      "fgm": 0,
+      "fga": 2,
+      "tpm": 0,
+      "tpa": 1,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 3,
+      "reb": 3,
+      "ast": 0,
+      "stl": 2,
+      "blk": 0,
+      "to": 1,
+      "pf": 0,
+      "min": 9.8,
+      "sec": 590
+     },
+     "source": "fiba"
+    },
+    "wallen-rhennam-vainqueur": {
+     "player_id": "wallen-rhennam-vainqueur",
+     "team": "Flammes Carolo Basket",
+     "side": "home",
+     "jersey": "10",
+     "status": "played",
+     "starter": false,
+     "stats": {
+      "pts": 2,
+      "fgm": 0,
+      "fga": 0,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 0,
+      "reb": 0,
+      "ast": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "pf": 0,
+      "min": 2.2,
+      "sec": 129
+     },
+     "source": "fiba"
+    },
+    "vaciana-gomis": {
+     "player_id": "vaciana-gomis",
+     "team": "Flammes Carolo Basket",
+     "side": "home",
+     "jersey": "75",
+     "status": "dnp",
+     "starter": false,
+     "stats": null,
+     "source": "fiba"
+    },
+    "maia-hirsch": {
+     "player_id": "maia-hirsch",
+     "team": "Flammes Carolo Basket",
+     "side": "home",
+     "jersey": "",
+     "status": "absent",
+     "starter": false,
+     "stats": null,
+     "source": "fiba"
+    },
+    "pauline-astier": {
+     "player_id": "pauline-astier",
+     "team": "ZVVZ USK Praha",
+     "side": "away",
+     "jersey": "18",
+     "status": "played",
+     "starter": true,
+     "stats": {
+      "pts": 10,
+      "fgm": 4,
+      "fga": 6,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 2,
+      "fta": 3,
+      "oreb": 0,
+      "dreb": 4,
+      "reb": 4,
+      "ast": 7,
+      "stl": 0,
+      "blk": 0,
+      "to": 4,
+      "pf": 4,
+      "min": 28.7,
+      "sec": 1722
+     },
+     "source": "fiba"
+    },
+    "migna-toure": {
+     "player_id": "migna-toure",
+     "team": "ZVVZ USK Praha",
+     "side": "away",
+     "jersey": "28",
+     "status": "played",
+     "starter": true,
+     "stats": {
+      "pts": 10,
+      "fgm": 3,
+      "fga": 13,
+      "tpm": 2,
+      "tpa": 9,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 2,
+      "dreb": 2,
+      "reb": 4,
+      "ast": 1,
+      "stl": 1,
+      "blk": 0,
+      "to": 3,
+      "pf": 2,
+      "min": 28.2,
+      "sec": 1694
+     },
+     "source": "fiba"
+    },
+    "aminata-gueye": {
+     "player_id": "aminata-gueye",
+     "team": "ZVVZ USK Praha",
+     "side": "away",
+     "jersey": "",
+     "status": "absent",
+     "starter": false,
+     "stats": null,
+     "source": "fiba"
+    }
+   },
+   "videos_checked": "2026-12-16",
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=u8xIRxcmej4",
+    "title": "Flammes Carolo Basket v ZVVZ USK Praha | Full Basketball Game | EuroLeague Women 2026-27",
+    "channel": "@euroleaguewomen",
+    "duration_s": 7455,
+    "kind": "full"
+   },
+   "highlights": {
+    "url": "https://www.youtube.com/watch?v=7YPFMea28GQ",
+    "title": "Flammes Carolo Basket v ZVVZ USK Praha | Full Game Highlights | EuroLeague Women 2026-27",
+    "channel": "@euroleaguewomen",
+    "duration_s": 654
+   }
+  },
+  {
+   "id": "ELW-135211",
+   "final": true,
+   "competition": "ELW",
+   "round": "Regular Season - Second Round",
+   "group": "E",
+   "date": "2026-12-16",
+   "tipoff_utc": "2026-12-16T19:00:00Z",
+   "venue": "Pabellon Principe Felipe, Zaragoza",
+   "home": {
+    "name": "Casademont Zaragoza",
+    "short": "Casademont Zaragoza",
+    "code": "ZARAG",
+    "score": 93
+   },
+   "away": {
+    "name": "KKZ Crvena Zvezda",
+    "short": "KKZ Crvena Zvezda",
+    "code": "KKZCZ",
+    "score": 42
+   },
+   "links": {
+    "game": "https://www.fiba.basketball/en/events/euroleague-women-26-27/games/135211-ZARAG-KKZCZ",
+    "boxscore": "https://www.fiba.basketball/en/events/euroleague-women-26-27/games/135211-ZARAG-KKZCZ#boxscore",
+    "pbp": "https://www.fiba.basketball/en/events/euroleague-women-26-27/games/135211-ZARAG-KKZCZ#playByPlay"
+   },
+   "lines": {
+    "ornella-bankole": {
+     "player_id": "ornella-bankole",
+     "team": "Casademont Zaragoza",
+     "side": "home",
+     "jersey": "3",
+     "status": "played",
+     "starter": true,
+     "stats": {
+      "pts": 13,
+      "fgm": 6,
+      "fga": 11,
+      "tpm": 1,
+      "tpa": 4,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 4,
+      "reb": 4,
+      "ast": 4,
+      "stl": 3,
+      "blk": 0,
+      "to": 3,
+      "pf": 2,
+      "min": 21.9,
+      "sec": 1316
+     },
+     "source": "fiba"
+    }
+   },
+   "videos_checked": "2026-12-16",
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=J0YXrYsPsdE",
+    "title": "Casademont Zaragoza v KKZ Crvena Zvezda | Full Basketball Game | EuroLeague Women 2026-27",
+    "channel": "@euroleaguewomen",
+    "duration_s": 6611,
+    "kind": "full"
+   },
+   "highlights": {
+    "url": "https://www.youtube.com/watch?v=-TdkzRvQjtM",
+    "title": "Casademont Zaragoza v KKZ Crvena Zvezda | Full Game Highlights | EuroLeague Women 2026-27",
+    "channel": "@euroleaguewomen",
+    "duration_s": 640
    }
   }
  ]
