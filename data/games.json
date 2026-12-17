@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:15:39.730Z",
+ "updated": "2026-12-17T01:46:24.392Z",
  "season": "2026-27",
  "games": [
   {
@@ -19939,7 +19939,7 @@
      "source": "fiba"
     }
    },
-   "videos_checked": "2026-12-16",
+   "videos_checked": "2026-12-17",
    "youtube": {
     "url": "https://www.youtube.com/watch?v=mC9TPGg91Hs",
     "title": "Regular Season | CIMSA CBK Mersin v Olympiacos SFP | Full Basketball Game | EuroCup Women 2026-27",
@@ -20177,7 +20177,7 @@
      "source": "fiba"
     }
    },
-   "videos_checked": "2026-12-16",
+   "videos_checked": "2026-12-17",
    "youtube": {
     "url": "https://www.youtube.com/watch?v=CfFr-Xn4Kdg",
     "title": "Regular Season | Zabiny Brno v Charnay Basket | Full Basketball Game | EuroCup Women 2026-27",
@@ -20242,7 +20242,7 @@
      "source": "fiba"
     }
    },
-   "videos_checked": "2026-12-16",
+   "videos_checked": "2026-12-17",
    "youtube": {
     "url": "https://www.youtube.com/watch?v=DCGIhTUDScw",
     "title": "ENEA AZS Politechnika Poznan v BCF Elfic Fribourg | Full Basketball Game | EuroCup Women 2026-27",
@@ -20505,7 +20505,7 @@
      "source": "fiba"
     }
    },
-   "videos_checked": "2026-12-16",
+   "videos_checked": "2026-12-17",
    "youtube": {
     "url": "https://www.youtube.com/watch?v=dqIbc-xoCOw",
     "title": "C'Chartres Metropole Basket Feminin v MBK Ruzomberok | Full Basketball Game | EuroCup Women 2026-27",
@@ -20759,7 +20759,7 @@
      "source": "fiba"
     }
    },
-   "videos_checked": "2026-12-16",
+   "videos_checked": "2026-12-17",
    "youtube": {
     "url": "https://www.youtube.com/watch?v=sJMU5lhbVv8",
     "title": "Regular Season | BLMA v PRO-NETWORK ENEA AJP Gorzow | Full Basketball Game | EuroCup Women 2026-27",
@@ -21509,13 +21509,19 @@
      "source": "fiba"
     }
    },
-   "videos_checked": "2026-12-16",
+   "videos_checked": "2026-12-17",
    "youtube": {
     "url": "https://www.youtube.com/watch?v=qSQnEmBlNDU",
     "title": "Regular Season | Valencia Basket Club v Emlak Konut | Full Basketball Game | EuroLeague Women2026-27",
     "channel": "@euroleaguewomen",
     "duration_s": 7770,
     "kind": "full"
+   },
+   "highlights": {
+    "url": "https://www.youtube.com/watch?v=pgYwFZukupk",
+    "title": "Valencia Basket Club v Emlak Konut | Full Game Highlights | EuroLeague Women 2026-27",
+    "channel": "@euroleaguewomen",
+    "duration_s": 659
    }
   },
   {
